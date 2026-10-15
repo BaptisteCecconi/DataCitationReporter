@@ -7,6 +7,7 @@ from rdflib import URIRef
 
 from ..mappings import OPENAIRE_RELATIONS
 from ..rdf import URIRefDoi, URIRefArXiv
+from .openaire_api import OpenAireAPIResult
 
 
 class RelationshipType(BaseModel):
@@ -155,11 +156,21 @@ class Relation:
         return self._relation[0]
 
 
-class ScholexplorerResultV3:
+class ScholexplorerResultV3(OpenAireAPIResult):
     """ScholexplorerResultV3 class"""
 
+    api_version = 3
+    api_name = "OpenAire Scholexplorer"
+    results_loader = PageResultType
+    relation_loader = Relation
+
     def __init__(self, raw_data: dict):
-        self.data = PageResultType(**raw_data)
-        print(f"Found {self.data.totalLinks} relations.")
-        self.version = 3
-        self.relations = [Relation(item) for item in self.data.result]
+        OpenAireAPIResult.__init__(self, raw_data)
+
+    @property
+    def results(self):
+        return self.data.result
+
+    @property
+    def relation_count(self):
+        return self.data.totalLinks

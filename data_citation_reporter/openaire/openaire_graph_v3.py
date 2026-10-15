@@ -9,6 +9,7 @@ from rdflib import URIRef
 
 from ..mappings import OPENAIRE_RELATIONS
 from ..rdf import URIRefDoi, URIRefArXiv
+from .openaire_api import OpenAireAPIResult
 
 
 class RecordTypeEnum(str, Enum):
@@ -367,11 +368,21 @@ class Relation:
         return self._relation[0]
 
 
-class OpenAireGraphLinksResultV3:
+class OpenAireGraphLinksResultV3(OpenAireAPIResult):
     """OpenAireGraphLinksResultV3 class"""
 
+    api_version = 3
+    api_name = "OpenAire Graph Links"
+    results_loader = SearchResponseRelationType
+    relation_loader = Relation
+
     def __init__(self, raw_data: dict):
-        self.data = SearchResponseRelationType(**raw_data)
-        print(f"Found {self.data.header.totalLinks} relations.")
-        self.version = 3
-        self.relations = [Relation(item) for item in self.data.results]
+        OpenAireAPIResult.__init__(self, raw_data)
+
+    @property
+    def results(self):
+        return self.data.results
+
+    @property
+    def relation_count(self):
+        return self.data.header.totalLinks

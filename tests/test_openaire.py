@@ -2,17 +2,20 @@
 """Test module for scholexplorer.py"""
 
 from collections import namedtuple
+import copy
 import pytest
 
 from rdflib import Graph, URIRef
 from rdflib.namespace import RDF
 
 from data_citation_reporter.openaire import (
+    query_openaire_graph_v3,
+    query_scholexplorer_v3,
+    query_openaire_api,
     get_openaire_graph,
-    get_openaire_graph_v3,
-    get_scholexplorer,
-    get_scholexplorer_v3,
 )
+import data_citation_reporter.openaire as openaire_module
+
 from data_citation_reporter.namespaces import CITO
 from data_citation_reporter.rdf import URIRefDoi
 
@@ -253,7 +256,7 @@ def test_get_openaire_graph_custom_api_url(mocker, custom_api_url, test_data, te
     mock_get.return_value = test_data
 
     # Call the function with custom API URL
-    result = get_openaire_graph_v3(test_pid, api_url=custom_api_url)
+    result = query_openaire_graph_v3(test_pid, api_url=custom_api_url)
 
     # Verify the result
     assert isinstance(result, Graph)
@@ -266,23 +269,23 @@ def test_get_openaire_graph_dispatch_v1():
     """Test get_openaire_graph with api_version=1"""
 
     with pytest.raises(NotImplementedError):
-        get_openaire_graph("10.1010/abcd", api_version=1)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Graph Links", api_version=1)
 
 
 def test_get_openaire_graph_dispatch_v2():
     """Test get_openaire_graph with api_version=2"""
 
     with pytest.raises(NotImplementedError):
-        get_openaire_graph("10.1010/abcd", api_version=2)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Graph Links", api_version=2)
 
 
 def test_get_openaire_graph_dispatch_v3(mocker):
     """Test get_openaire_graph with api_version=3"""
 
-    mock_get = mocker.patch("data_citation_reporter.openaire.get_openaire_graph_v3")
+    mock_get = mocker.patch("data_citation_reporter.openaire.query_openaire_graph_v3")
     mock_get.return_value = "test"
 
-    result = get_openaire_graph(URIRef("https://doi.org/10.1010/abcd"), api_version=3)
+    result = query_openaire_api(URIRef("https://doi.org/10.1010/abcd"), api_name="OpenAire Graph Links", api_version=3)
 
     assert result == "test"
     mock_get.assert_called_once_with("10.1010/abcd", use_cache=True)
@@ -292,14 +295,14 @@ def test_get_openaire_graph_dispatch_v4():
     """Test get_openaire_graph with api_version=4"""
 
     with pytest.raises(NotImplementedError):
-        get_openaire_graph("10.1010/abcd", api_version=4)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Graph Links", api_version=4)
 
 
 def test_get_openaire_graph_dispatch_v0():
     """Test get_openaire_graph with api_version=x"""
 
     with pytest.raises(ValueError):
-        get_openaire_graph("10.1010/abcd", api_version=0)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Graph Links", api_version=0)
 
 
 def test_get_openaire_graph_v3(mocker):
@@ -308,7 +311,7 @@ def test_get_openaire_graph_v3(mocker):
     mock_get = mocker.patch("data_citation_reporter.openaire.get")
     mock_get.return_value = None
 
-    result = get_openaire_graph_v3(URIRef("https://doi.org/10.1010/abcd"))
+    result = query_openaire_graph_v3(URIRef("https://doi.org/10.1010/abcd"))
 
     assert isinstance(result, Graph)
     assert len(result) == 0
@@ -320,23 +323,25 @@ def test_get_scholexplorer_dispatch_v1():
     """Test get_scholexplorer with api_version=1"""
 
     with pytest.raises(NotImplementedError):
-        get_scholexplorer("10.1010/abcd", api_version=1)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Scholexplorer", api_version=1)
 
 
 def test_get_scholexplorer_dispatch_v2():
     """Test get_scholexplorer with api_version=2"""
 
     with pytest.raises(NotImplementedError):
-        get_scholexplorer("10.1010/abcd", api_version=2)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Scholexplorer", api_version=2)
 
 
 def test_get_scholexplorer_dispatch_v3(mocker):
     """Test get_scholexplorer with api_version=3"""
 
-    mock_get = mocker.patch("data_citation_reporter.openaire.get_scholexplorer_v3")
+    mock_get = mocker.patch("data_citation_reporter.openaire.query_scholexplorer_v3")
     mock_get.return_value = "test"
 
-    result = get_scholexplorer(URIRef("https://doi.org/10.1010/abcd"), api_version=3)
+    result = query_openaire_api(
+        URIRef("https://doi.org/10.1010/abcd"), api_name="OpenAire Scholexplorer", api_version=3
+    )
 
     assert result == "test"
     mock_get.assert_called_once_with("10.1010/abcd", use_cache=True)
@@ -346,7 +351,7 @@ def test_get_scholexplorer_dispatch_v0():
     """Test get_scholexplorer with api_version=0"""
 
     with pytest.raises(ValueError):
-        get_scholexplorer("10.1010/abcd", api_version=0)
+        query_openaire_api("10.1010/abcd", api_name="OpenAire Scholexplorer", api_version=0)
 
 
 def test_get_scholexplorer_v3_empty(mocker):
@@ -355,7 +360,7 @@ def test_get_scholexplorer_v3_empty(mocker):
     mock_get = mocker.patch("data_citation_reporter.openaire.get")
     mock_get.return_value = None
 
-    result = get_scholexplorer_v3(URIRef("https://doi.org/10.1010/abcd"))
+    result = query_scholexplorer_v3(URIRef("https://doi.org/10.1010/abcd"))
 
     assert isinstance(result, Graph)
     assert len(result) == 0
@@ -369,16 +374,20 @@ def test_get_scholexplorer_v3(mocker):
     mock_get = mocker.patch("data_citation_reporter.openaire.get")
     mock_get.return_value = 1
 
-    mock_scholexplorer_result_v3 = mocker.patch("data_citation_reporter.openaire.ScholexplorerResultV3")
     Relation = namedtuple("Relation", ["source", "relation", "target"])
     rel = Relation(
         source=URIRef("https://doi.org/10.1010/abcd"),
         relation=URIRef("ns:cites"),
         target=URIRef("https://doi.org/10.2020/defg"),
     )
-    mock_scholexplorer_result_v3.return_value.relations = [rel]
+    mock_loader = mocker.MagicMock()
+    mock_loader.return_value.relations = [rel]
 
-    result = get_scholexplorer_v3(URIRef("https://doi.org/10.1010/abcd"))
+    new_config = copy.deepcopy(openaire_module.api_config)
+    new_config["OpenAire Scholexplorer"]["loaders"][3] = mock_loader
+    mocker.patch("data_citation_reporter.openaire.api_config", new_config)
+
+    result = query_scholexplorer_v3(URIRef("https://doi.org/10.1010/abcd"), use_cache=False)
 
     assert isinstance(result, Graph)
     assert len(result) == 6

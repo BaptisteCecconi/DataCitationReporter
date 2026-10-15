@@ -183,6 +183,7 @@ def parse_doi_metadata_to_graph(metadata: Dict) -> Graph:
             else:
                 print(f"{relation['type']} citation type is not supported")
                 continue
+            # TODO: change relation type depending on "citations"/"parts"/"partOf"   # pylint: disable=fixme
             g.add_with_prov(
                 (related_doi, datacite_relation("Cites"), doi),
                 prov={PROV.wasInformedBy: Literal("DataCite Commons")},
