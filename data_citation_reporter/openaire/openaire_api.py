@@ -8,7 +8,7 @@ class OpenAireAPIResult:
     """OpenAire generic API result class"""
 
     api_version: int
-    api_name: str = "Template OpenAire API"
+    api_name: str
     results_loader: Callable
     relation_loader: Callable
 
