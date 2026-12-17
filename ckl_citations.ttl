@@ -1,0 +1,62 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ivoarel: <http://www.ivoa.net/rdf/voresource/relationship_type#> .
+
+<https://doi.org/10.25935/2f8g-c505> dcterms:isReferencedBy <https://doi.org/10.25935/h98j-ma66> .
+
+<https://doi.org/10.25935/4pks-d207> dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> .
+
+<https://doi.org/10.25935/8zff-nx36> dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2102.07588>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.48550/arxiv.2102.07588>,
+        <https://doi.org/10.5194/egusphere-egu22-2270> ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.48550/arxiv.2102.07588> .
+
+<https://doi.org/10.25935/9c80-w202> dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2307.04615>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.48550/arxiv.2307.04615> .
+
+<https://doi.org/10.25935/ce9q-n094> dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> .
+
+<https://doi.org/10.25935/d1h2-z977> dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> .
+
+<https://doi.org/10.25935/dz99-s514> dcterms:isReferencedBy <https://doi.org/10.1029/2023ja03128> .
+
+<https://doi.org/10.25935/fwtq-v202> dcterms:isReferencedBy <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.25935/6jg4-mk86> .
+
+<https://doi.org/10.25935/kpge-zb59> dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.25935/tv9m-hx48> .
+
+<https://doi.org/10.25935/nhb2-wy29> dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.3389/fspas.2022.1049677> ;
+    ivoarel:Cites <https://doi.org/10.3389/fspas.2022.1001166>,
+        <https://doi.org/10.48550/arxiv.2207.12454>,
+        <https://doi.org/10.48550/arxiv.2401.08471> .
+
+<https://doi.org/10.25935/txka-y235> dcterms:isReferencedBy <https://doi.org/10.1029/2020ja028138> .
+
+<https://doi.org/10.25935/6jg4-mk86> dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.17189/1519708> ;
+    ivoarel:Cites <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.3389/fspas.2022.1001166>,
+        <https://doi.org/10.48550/arxiv.2207.12454>,
+        <https://doi.org/10.48550/arxiv.2401.08471> .
+
+<https://doi.org/10.25935/ayzp-1833> dcterms:isReferencedBy <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.25935/m643-rz62> dcterms:isReferencedBy <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/hfjx-xx26> .
+
+<https://doi.org/10.25935/hfjx-xx26> dcterms:isReferencedBy <https://doi.org/10.1029/2022ja030449>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.3389/fspas.2022.1049677> .
+

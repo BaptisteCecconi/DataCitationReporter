@@ -1,0 +1,116 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix ns2: <http://purl.org/vocab/frbr/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-6737-251X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Menietti, J. Douglas" .
+
+<https://orcid.org/0000-0001-6826-2486> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Yao, Zhonghua" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-0431-2381> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fischer, Georg" .
+
+<https://orcid.org/0000-0002-1326-8829> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Wwwu, Siyuan" .
+
+<https://orcid.org/0000-0002-2542-9001> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Xu, Yan" .
+
+<https://orcid.org/0000-0002-3064-1082> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Ye, Shengyi" .
+
+<https://orcid.org/0000-0002-5471-6202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Kurth, William" .
+
+<https://orcid.org/0000-0003-0635-7361> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jackman, Caitriona" .
+
+<https://orcid.org/0000-0003-3780-4953> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "O'Dwyer, Elizabeth Patricia" .
+
+<https://orcid.org/0000-0003-4267-0486> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Yao, Shuo" .
+
+<https://orcid.org/0000-0003-4810-6958> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Taubenschuss, Ulrich" .
+
+<https://doi.org/10.1029/2022gl099237> dcterms:references <https://doi.org/10.25935/8may-4320> .
+
+<https://doi.org/10.3389/fspas.2022.1049677> dcterms:references <https://doi.org/10.25935/8may-4320> ;
+    ns1:cites <https://doi.org/10.25935/8may-4320> ;
+    ns1:citesForInformation <https://doi.org/10.25935/8may-4320> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/8may-4320> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6737-251X>,
+        <https://orcid.org/0000-0001-6826-2486>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-2542-9001>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-3780-4953>,
+        <https://orcid.org/0000-0003-4267-0486>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:publisher "MASER/PADC" ;
+    dcterms:title "Saturn Anomalous Myriametric Radiation, A New Type of Saturn Radio Emission Revealed by Cassini. Supplementary material: Catalogue of events." ;
+    ns2:supplementOf <https://doi.org/10.1029/2022gl099237> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2022gl099237> ;
+    rdf:predicate ns2:supplementOf ;
+    rdf:subject <https://doi.org/10.25935/8may-4320> ;
+    prov:wasInformedBy "MASER/PADC",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/8may-4320> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2022gl099237> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/8may-4320> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/8may-4320> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/8may-4320> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

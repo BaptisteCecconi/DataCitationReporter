@@ -1,0 +1,133 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/73xj-za95> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7353-5549>,
+        <https://orcid.org/0000-0001-7573-5165>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8784-5919>,
+        <https://orcid.org/0000-0001-9745-0400>,
+        <https://orcid.org/0000-0002-0606-7172>,
+        <https://orcid.org/0000-0002-0945-8996>,
+        <https://orcid.org/0000-0002-1139-5920>,
+        <https://orcid.org/0000-0002-2779-036X>,
+        <https://orcid.org/0000-0002-4001-6352>,
+        <https://orcid.org/0000-0002-5367-1188>,
+        <https://orcid.org/0000-0002-6308-7890>,
+        <https://orcid.org/0000-0002-7403-7127>,
+        <https://orcid.org/0000-0002-9588-6531>,
+        <https://orcid.org/0000-0003-0277-3253>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-1526-1249>,
+        <https://orcid.org/0000-0003-3461-5604>,
+        <https://orcid.org/0000-0003-3823-127X>,
+        <https://orcid.org/0000-0003-4711-522X>,
+        <https://orcid.org/0009-0003-4368-1328>,
+        <https://orcid.org/0009-0005-3389-8819> ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Type-III Solar Radio Bursts at Mars: a 16.5-year catalogue from Mars Express-MARSIS at 0.1-5.5 MHz" ;
+    ns1:providesDataFor <https://www.ivoa.net/rdf/facility#mars-express> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-7353-5549> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lester, Mark" .
+
+<https://orcid.org/0000-0001-7573-5165> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Opgenoorth, Hermann Josef" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0001-8784-5919> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Regan, Catherine Elizabeth" .
+
+<https://orcid.org/0000-0001-9745-0400> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Gallagher, Peter" .
+
+<https://orcid.org/0000-0002-0606-7172> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jebaraj, Immanuel Christopher" .
+
+<https://orcid.org/0000-0002-0945-8996> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Musset, Sophie" .
+
+<https://orcid.org/0000-0002-1139-5920> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fogg, Alexandra Ruth" .
+
+<https://orcid.org/0000-0002-2779-036X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Meggi, Dikshita" .
+
+<https://orcid.org/0000-0002-4001-6352> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Harada, Yuki" .
+
+<https://orcid.org/0000-0002-5367-1188> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Plaut, Jeffrey" .
+
+<https://orcid.org/0000-0002-6308-7890> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Stergiopoulou, Katerina" .
+
+<https://orcid.org/0000-0002-7403-7127> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Joyce, Simon" .
+
+<https://orcid.org/0000-0002-9588-6531> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cicchetti, Andrea" .
+
+<https://orcid.org/0000-0003-0277-3253> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Sanchez-Cano, Beatriz" .
+
+<https://orcid.org/0000-0003-0635-7361> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jackman, Caitriona" .
+
+<https://orcid.org/0000-0003-1526-1249> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Gerekos, Christopher" .
+
+<https://orcid.org/0000-0003-3461-5604> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Witasse, Olivier" .
+
+<https://orcid.org/0000-0003-3823-127X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Ippolito, Alessandro" .
+
+<https://orcid.org/0000-0003-4711-522X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cañizares, Luis Alberto" .
+
+<https://orcid.org/0009-0003-4368-1328> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Carter, Samuel" .
+
+<https://orcid.org/0009-0005-3389-8819> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Siebenaler, Louis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://www.ivoa.net/rdf/facility#mars-express> ;
+    rdf:predicate ns1:providesDataFor ;
+    rdf:subject <https://doi.org/10.25935/73xj-za95> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+

@@ -1,0 +1,48 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://ror.org/029nkcm90> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Observatoire de Paris" .
+
+<https://doi.org/10.25935/7nsb-wv53> a dcmitype:InteractiveResource,
+        schema:CreativeWork ;
+    dcterms:creator <https://ror.org/029nkcm90> ;
+    dcterms:hasPart <https://doi.org/10.25935/82p1-3d33>,
+        <https://doi.org/10.25935/d3ry-dk06>,
+        <https://doi.org/10.25935/spdf-2p97> ;
+    dcterms:isPartOf <https://ror.org/01vqrde47> ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Nançay Decameter Array (NDA) Telescope" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://ror.org/01vqrde47> ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/7nsb-wv53> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/82p1-3d33> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/7nsb-wv53> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/spdf-2p97> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/7nsb-wv53> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/d3ry-dk06> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/7nsb-wv53> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+

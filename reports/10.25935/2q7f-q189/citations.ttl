@@ -1,0 +1,45 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/2q7f-q189> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "PADC/CDN" ;
+    dcterms:title "ORN NDA JunoN EDR Dataset Specification" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://orcid.org/0000-0002-4706-5202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Viou, Cedric" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+

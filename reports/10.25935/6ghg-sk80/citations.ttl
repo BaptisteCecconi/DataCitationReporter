@@ -1,0 +1,47 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/6ghg-sk80> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-6376-1144>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:publisher "PADC/CDN" ;
+    dcterms:title "SRN NDA Routine Sun EDR CDF Dataset Specification" ;
+    ns1:documents <https://doi.org/10.25935/zzv2-pe64> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://orcid.org/0000-0002-6376-1144> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Masson, Sophie" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zzv2-pe64> ;
+    rdf:predicate ns1:documents ;
+    rdf:subject <https://doi.org/10.25935/6ghg-sk80> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

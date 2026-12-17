@@ -1,0 +1,108 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.48550/arxiv.1808.08055> ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/1zbg-ek27> .
+
+<https://doi.org/10.48550/arxiv.2409.16038> ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/1zbg-ek27> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-4475-0930> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aicardi, Stéphane" .
+
+<https://doi.org/10.1051/0004-6361/201630025> ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/1zbg-ek27> .
+
+<https://doi.org/10.25935/1zbg-ek27> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4475-0930> ;
+    dcterms:publisher "PADC/MASER" ;
+    dcterms:title "Collection of Jovian Radio Emission Probability and Occurrence Maps" ;
+    ns1:citesAsDataSource <https://adsabs.harvard.edu/abs/1993a&as...98..529l>,
+        <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1553/pre8s45> ;
+    ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1002/2016ja023779> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1553/pre8s45> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1zbg-ek27> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/201630025> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1zbg-ek27> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.48550/arxiv.1808.08055> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/201630025> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/tv9m-hx48> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://adsabs.harvard.edu/abs/1993a&as...98..529l> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/202244246> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/201833586> ;
+    rdf:predicate ns1:citesAsDataSource ;
+    rdf:subject <https://doi.org/10.25935/1zbg-ek27> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1zbg-ek27> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2409.16038> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+

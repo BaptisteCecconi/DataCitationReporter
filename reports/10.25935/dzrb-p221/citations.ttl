@@ -1,0 +1,160 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0001-9177-8405> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Mays, Mona" .
+
+<https://orcid.org/0000-0003-0277-3253> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Sanchez-Cano, Beatriz" .
+
+<https://orcid.org/0000-0003-0635-7361> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jackman, Caitriona" .
+
+<https://orcid.org/0000-0003-3461-5604> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Witasse, Olivier" .
+
+<https://doi.org/10.17189/1519608> dcite:issourceof <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/zkxb-6c84> dcite:issourceof <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3389/fspas.2022.800279> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    dcite:cites <https://doi.org/10.25935/dzrb-p221> ;
+    dcite:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/dzrb-p221> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9177-8405>,
+        <https://orcid.org/0000-0003-0277-3253>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-3461-5604> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Effect of an interplanetary coronal mass ejection on Saturn’s radio emission. Supplementary material" ;
+    dcite:Cites <http://aspbooks.org/publications/347/029.pdf>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2009ja014262> ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1519608>,
+        <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:IsSupplementTo <https://doi.org/10.3389/fspas.2022.800279> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519608> ;
+    rdf:predicate dcite:IsDerivedFrom ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/s12145-010-0049-0> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/dzrb-p221> ;
+    rdf:predicate dcite:issourceof ;
+    rdf:subject <https://doi.org/10.17189/1519608> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Datacite)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/j.pss.2017.07.007> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2009ja014262> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/dzrb-p221> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Crossref, OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2004ja010959> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/dzrb-p221> ;
+    rdf:predicate dcite:issourceof ;
+    rdf:subject <https://doi.org/10.25935/zkxb-6c84> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Datacite)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/j.ascom.2014.12.007> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:IsDerivedFrom ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.3389/fspas.2022.800279> ;
+    rdf:predicate dcite:IsSupplementTo ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/j.ascom.2014.07.007> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <http://aspbooks.org/publications/347/029.pdf> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/dzrb-p221> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/s11214-004-1432-2> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/dzrb-p221> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/dzrb-p221> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "NASA ADS",
+        "OpenCitations" .
+

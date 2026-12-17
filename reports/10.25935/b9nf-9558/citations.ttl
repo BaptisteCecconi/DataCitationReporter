@@ -1,0 +1,58 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-9621-0365> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Moncuquet, Michel" .
+
+<https://doi.org/10.25935/1sxh-aq56> dcite:haspart <https://doi.org/10.25935/b9nf-9558> ;
+    dcite:isPartOf <https://doi.org/10.25935/b9nf-9558> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/b9nf-9558> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Schippers, Patricia" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-9621-0365> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos QTN Data Collection V1.0" ;
+    dcite:IsDescribedBy <https://doi.org/10.1002/2013ja019199> ;
+    dcite:IsPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/b9nf-9558> ;
+    rdf:predicate dcite:haspart ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Datacite)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1002/2013ja019199> ;
+    rdf:predicate dcite:IsDescribedBy ;
+    rdf:subject <https://doi.org/10.25935/b9nf-9558> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/b9nf-9558> ;
+    rdf:predicate dcite:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "DataCite Commons" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1sxh-aq56> ;
+    rdf:predicate dcite:IsPartOf ;
+    rdf:subject <https://doi.org/10.25935/b9nf-9558> ;
+    prov:wasInformedBy "ObsParis" .
+

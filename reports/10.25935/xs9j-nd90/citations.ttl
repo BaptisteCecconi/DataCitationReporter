@@ -1,0 +1,412 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+@prefix vorel: <http://www.ivoa.net/rdf/voresource/relationship_type#> .
+
+<https://doi.org/10.1029/2007ja012900> biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1029/2024ja033560> dcterms:references <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1029/2025gl114876> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2026ja035237> dcterms:references <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-0431-2381> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fischer, Georg" .
+
+<https://orcid.org/0000-0002-1326-8829> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Wu, Siyuan" .
+
+<https://orcid.org/0000-0002-2542-9001> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Xu, Yan" .
+
+<https://orcid.org/0000-0002-5471-6202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Kurth, William S." .
+
+<https://orcid.org/0000-0002-7125-0942> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Guo, Ruilong" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.1016/j.icarus.2021.114661> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1029/2023je008118> dcterms:references <https://doi.org/10.1051/0004-6361/202347279>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1134/s1063773724700026> dcterms:references <https://doi.org/10.1051/0004-6361/202347279> ;
+    ns1:cites <https://doi.org/10.1051/0004-6361/202347279> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/1538-4357/ac0af1> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2022gl099237> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:cites <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023gl105318> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:cites <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031287> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:cites <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/1sxh-aq56> dcterms:hasPart <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.25935/j7br-f293> ns1:documents <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.48550/arxiv.2108.10161> ns1:cites <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1029/2021gl096990> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:cites <https://doi.org/10.25935/xs9j-nd90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1051/0004-6361/202347279> a schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Long, Minyi" ],
+        [ a foaf:Person ;
+            foaf:name "Menietti, Johns D." ],
+        [ a foaf:Person ;
+            foaf:name "Wang, Jian" ],
+        [ a foaf:Person ;
+            foaf:name "Yao, Zhonghua" ],
+        [ a foaf:Person ;
+            foaf:name "Ye, Shengyi" ],
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-2542-9001>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-7125-0942> ;
+    dcterms:isPartOf "['Astronomy &amp; Astrophysics']" ;
+    dcterms:publisher "EDP Sciences" ;
+    dcterms:title "Phase locking among Saturn radio emissions revealed by<i>Cassini</i>observations" ;
+    ns1:cites <https://doi.org/10.1002/jgra.50397>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1016/j.icarus.2015.03.014>,
+        <https://doi.org/10.1086/160554>,
+        <https://doi.org/10.1098/rspa.1933.0149>,
+        <https://doi.org/10.1126/science.aat2027>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.3847/1538-3881/ab818d>,
+        <https://doi.org/10.3847/1538-4357/ac85b2>,
+        <https://doi.org/10.3847/2041-8213/ab4e20>,
+        <https://doi.org/10.48550/arxiv.2108.10161> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "CrossRef" .
+
+<https://doi.org/10.25935/xs9j-nd90> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    dcterms:publisher "PADC" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos N2 Dataset" ;
+    ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/zmmz-ca38> ;
+    ns1:isDocumentedBy <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2023gl105318> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/j.icarus.2021.114661> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/978-1-4020-2774-1_6> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.3847/1538-3881/ab818d> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2022gl099237> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja033560> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2022gl099237> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/202347279> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1134/s1063773724700026> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/202347279> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1134/s1063773724700026> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/ac0af1> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1029/2023gl105318> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zmmz-ca38> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.25935/xs9j-nd90> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:documents ;
+    rdf:subject <https://doi.org/10.25935/j7br-f293> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1098/rspa.1933.0149> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1029/2021gl096990> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.3847/2041-8213/ab4e20> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2021gl096990> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/202347279> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2023je008118> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1029/2022gl099237> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "Curator" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.1016/j.icarus.2021.114661> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.1029/2021gl096990> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2108.10161> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1sxh-aq56> ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/xs9j-nd90> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2023ja031287> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.3847/1538-4357/ac85b2> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/j7br-f293> ;
+    rdf:predicate ns1:isDocumentedBy ;
+    rdf:subject <https://doi.org/10.25935/xs9j-nd90> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2023gl105318> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2026ja035237> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/ac0af1> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1086/160554> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2023ja031287> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.1029/2007ja012900> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2025gl114876> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1029/2023ja031287> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2023je008118> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/xs9j-nd90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2021gl096990> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.48550/arxiv.2108.10161> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1002/jgra.50397> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1126/science.aat2027> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/j.icarus.2015.03.014> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202347279> ;
+    prov:wasInformedBy "OpenAire Graph Links v3",
+        "OpenAire Scholexplorer v3" .
+

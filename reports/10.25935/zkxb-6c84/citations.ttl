@@ -1,0 +1,137 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+@prefix vorel: <http://www.ivoa.net/rdf/voresource/relationship_type#> .
+
+<https://doi.org/10.25935/1sxh-aq56> dcite:isPartOf <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://doi.org/10.25935/prex-mbcb> dcite:cites <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://doi.org/10.48550/arxiv.2207.12454> biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.3389/fspas.2022.1001166> dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://doi.org/10.1029/2007ja012900> dcite:documents <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031926> dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:cites <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:references <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3389/fspas.2022.800279> dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:cites <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:references <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/zkxb-6c84> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos SKR Dataset" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1029/2007ja012900> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2023ja031926> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "DataCite Commons" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1001166> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.25935/prex-mbcb> ;
+    prov:wasInformedBy "DataCite Commons" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.1029/2023ja031926> ;
+    prov:wasInformedBy "DataCite Commons",
+        "OpenAIRE Graph (via Crossref, OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.1029/2023ja031926> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1001166> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "NASA ADS",
+        "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:documents ;
+    rdf:subject <https://doi.org/10.1029/2007ja012900> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Datacite)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2207.12454> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.800279> ;
+    prov:wasInformedBy "OpenAIRE Graph (via OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2007ja012900> ;
+    rdf:predicate dcite:IsDocumentedBy ;
+    rdf:subject <https://doi.org/10.25935/zkxb-6c84> ;
+    prov:wasInformedBy "ObsParis" .
+

@@ -1,0 +1,26 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/08gz-md45> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Hoang, Sang" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:publisher "PADC/MASER" ;
+    dcterms:title "PROPOSITION D'ARCHIVAGE AU CDPP DES DONNEES RADIO WIND/WAVES" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0003-4217-7333> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bonnin, Xavier" .
+

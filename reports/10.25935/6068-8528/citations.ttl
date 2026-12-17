@@ -1,0 +1,210 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1016/0092-640x(76)90039-5> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1016/0092-640x(82)90005-5> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1016/j.asr.2023.09.066> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1016/s0092-640x(73)80005-1> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1016/s0092-640x(83)80007-2> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1086/190430> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1086/190589> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.1086/191690> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.25935/hfjx-xx26> ns1:cites <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.25935/m643-rz62> ns1:cites <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.25935/prex-4xv6> ns1:cites <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.48550/arxiv.2403.14540> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.48550/arxiv.2506.14114> dcterms:references <https://doi.org/10.25935/6068-8528> .
+
+<https://orcid.org/0000-0001-5559-684X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bonnin, Xavier" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-4209-1479> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Taylor, Mark" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://doi.org/10.3389/fspas.2022.1049677> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    ns1:cites <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/6068-8528> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-5559-684X>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4209-1479>,
+        <https://orcid.org/0000-0002-4698-9542> ;
+    dcterms:publisher "PADC/MASER" ;
+    dcterms:title "JSON Implementation of Time-Frequency Radio Catalogues: TFCat" ;
+    ns1:cites <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d>,
+        <https://ivoa.net/documents/ucd1+/> ;
+    ns1:isCitedBy <https://doi.org/10.3389/fspas.2022.1049677> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2403.14540> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://ivoa.net/documents/ucd1+/> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17487/rfc7493> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/s0092-640x(83)80007-2> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/s0092-640x(73)80005-1> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1086/190589> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1086/190430> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17487/rfc7159> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/hfjx-xx26> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17487/rfc6838> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/0092-640x(82)90005-5> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/0092-640x(76)90039-5> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/m643-rz62> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2506.14114> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.3389/fspas.2022.1049677> ;
+    rdf:predicate ns1:isCitedBy ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "PADC/MASER" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/prex-4xv6> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/j.asr.2023.09.066> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6068-8528> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1086/191690> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17487/rfc2119> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/MASER" .
+

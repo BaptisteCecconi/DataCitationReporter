@@ -1,0 +1,37 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/vocab/frbr/core#> .
+@prefix ns2: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.26093/cds/vizier.32770453> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Le Squeren, A.M." ],
+        [ a foaf:Person ;
+            foaf:name "David, P." ],
+        [ a foaf:Person ;
+            foaf:name "Sivagnanam, P." ] ;
+    dcterms:publisher "Centre de Donnees Strasbourg (CDS)" ;
+    dcterms:title "OH maser survey of cool IRAS sources" ;
+    ns2:cites <https://doi.org/10.26093/cds/vizier> ;
+    ns1:supplementOf <https://adsabs.harvard.edu/abs/1993a&a...277..453d> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.26093/cds/vizier> ;
+    rdf:predicate ns2:cites ;
+    rdf:subject <https://doi.org/10.26093/cds/vizier.32770453> ;
+    prov:wasInformedBy "Centre de Donnees Strasbourg (CDS)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://adsabs.harvard.edu/abs/1993a&a...277..453d> ;
+    rdf:predicate ns1:supplementOf ;
+    rdf:subject <https://doi.org/10.26093/cds/vizier.32770453> ;
+    prov:wasInformedBy "Centre de Donnees Strasbourg (CDS)" .
+

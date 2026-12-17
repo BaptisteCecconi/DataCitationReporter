@@ -1,0 +1,110 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1051/0004-6361/202557706> dcterms:references <https://doi.org/10.25935/4pks-d207> .
+
+<https://doi.org/10.5281/zenodo.4280546> ns1:compiles <https://doi.org/10.25935/4pks-d207> .
+
+<https://orcid.org/0000-0001-5052-3473> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Alvarado Gómez, Julián David" .
+
+<https://orcid.org/0000-0002-9552-8822> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Louis, Corentin" .
+
+<https://orcid.org/0000-0002-9630-6463> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Strugarek, Antoine" .
+
+<https://orcid.org/0000-0003-0695-6487> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Chebly, Judy J." .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.25935/4pks-d207> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-5052-3473>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0002-9630-6463>,
+        <https://orcid.org/0000-0003-0695-6487>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:hasPart <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977> ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Predicting realistic radio emission from compact star-planet systems. Online Supplementary Material" ;
+    ns1:cites <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.48550/arxiv.2307.04615> ;
+    ns1:isCompiledBy <https://doi.org/10.5281/zenodo.17047296> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.5281/zenodo.17047296> ;
+    rdf:predicate ns1:isCompiledBy ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/4pks-d207> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202557706> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.48550/arxiv.2307.04615> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/d1h2-z977> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/201935161> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/4pks-d207> ;
+    rdf:predicate ns1:compiles ;
+    rdf:subject <https://doi.org/10.5281/zenodo.4280546> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1093/mnras/stad2100> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/ce9q-n094> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/9c80-w202> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207> ;
+    prov:wasInformedBy "Observatoire de Paris",
+        "Openaire Scholexplorer v3" .
+

@@ -1,0 +1,75 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.3390/rs15020346> ns1:cites <https://doi.org/10.25935/6p7v-4208> .
+
+<https://orcid.org/0000-0001-6565-2921> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Roberts, Aaron" .
+
+<https://orcid.org/0000-0001-9426-8558> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bocchialini, Karine" .
+
+<https://orcid.org/0000-0001-9745-0400> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Gallagher, Peter" .
+
+<https://orcid.org/0000-0002-0156-8162> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aboudarham, Jean" .
+
+<https://orcid.org/0000-0002-1009-7163> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fox, Peter" .
+
+<https://orcid.org/0000-0002-2980-1659> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jacquey, Christian" .
+
+<https://orcid.org/0000-0002-5177-6875> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Csillaghy, André" .
+
+<https://orcid.org/0000-0002-5422-1963> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Messerotti, Mauro" .
+
+<https://orcid.org/0000-0003-3323-7488> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Hurlburt, Neal" .
+
+<https://doi.org/10.25935/6p7v-4208> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Richards, Philip J." ],
+        [ a foaf:Person ;
+            foaf:name "Bentley, Robert D." ],
+        [ a foaf:Person ;
+            foaf:name "Brooke, John" ],
+        <https://orcid.org/0000-0001-6565-2921>,
+        <https://orcid.org/0000-0001-9426-8558>,
+        <https://orcid.org/0000-0001-9745-0400>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-1009-7163>,
+        <https://orcid.org/0000-0002-2980-1659>,
+        <https://orcid.org/0000-0002-5177-6875>,
+        <https://orcid.org/0000-0002-5422-1963>,
+        <https://orcid.org/0000-0003-3323-7488> ;
+    dcterms:publisher "BASS2000" ;
+    dcterms:title "HELIO, a powerful tool for Space Weather Science" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6p7v-4208> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.3390/rs15020346> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

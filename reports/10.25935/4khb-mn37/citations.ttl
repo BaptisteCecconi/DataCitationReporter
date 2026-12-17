@@ -1,0 +1,110 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-0385-5755> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Duchene, Alexia" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://orcid.org/0000-0002-4706-5202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Viou, Cedric" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://doi.org/10.25935/4khb-mn37> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:publisher "PADC/CDN" ;
+    dcterms:title "ORN NDA NewRoutine Sun EDR FITS Dataset Specification, version 1.1" ;
+    ns1:cites <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.2011.12139>,
+        <https://doi.org/10.5281/zenodo.5719254> ;
+    ns1:documents <https://doi.org/10.25935/x1yw-1w68> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.48550/arxiv.1709.03821> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/gm119p0321> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.48550/arxiv.2011.12139> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/0019-1035(80)90185-2> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1553/pre8s455> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361:20010923> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1051/0004-6361/201424653> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC/CDN" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/x1yw-1w68> ;
+    rdf:predicate ns1:documents ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.5281/zenodo.5719254> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/4khb-mn37> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

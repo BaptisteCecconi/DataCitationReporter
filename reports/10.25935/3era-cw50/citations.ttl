@@ -1,0 +1,39 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.3847/1538-4357/ac34ed> dcterms:references <https://doi.org/10.25935/3era-cw50> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.48550/arxiv.2110.10935> ns1:cites <https://doi.org/10.25935/3era-cw50> .
+
+<https://doi.org/10.25935/3era-cw50> a dcmitype:Text,
+        schema:Report ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Jacqueline Couteret" ],
+        [ a foaf:Person ;
+            foaf:name "Carlo Rosolen" ],
+        [ a foaf:Person ;
+            foaf:name "Jérôme de la Noë " ] ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Etalonnage du Réseau Décamétrique II: Systèmes Electroniques" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/3era-cw50> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/ac34ed> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/3era-cw50> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2110.10935> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

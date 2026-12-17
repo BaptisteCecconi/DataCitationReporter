@@ -1,0 +1,136 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix ns2: <http://purl.org/vocab/frbr/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.25935/3pve-gc54> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Vogl, Dieter" ],
+        [ a foaf:Person ;
+            foaf:name "Boisnard, Gaëlle" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "PADC" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos Data Collection Description (Version 1.9)" ;
+    ns1:cites <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972> ;
+    ns1:citesForInformation <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972> ;
+    ns1:documents <https://doi.org/10.25935/1sxh-aq56> ;
+    ns2:revisionOf <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2003ja010260> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/s11214-004-1434-0> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2004rs003070> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1sxh-aq56> ;
+    rdf:predicate ns1:documents ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/96rs01972> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/j7br-f293> ;
+    rdf:predicate ns2:revisionOf ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2004rs003070> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/978-1-4020-2774-1_6> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/95rs02479> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2003ja010260> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/96rs01972> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/95rs02479> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2003ja010261> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2003ja010261> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

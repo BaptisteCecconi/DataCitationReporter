@@ -1,0 +1,118 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1016/j.icarus.2022.115418> dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/prex-bpth> ns1:cites <https://doi.org/10.25935/1fqm-fs07> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-4688-6575> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "DEBISSCHOP, Laura" .
+
+<https://doi.org/10.3389/fspas.2022.1049677> dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    ns1:cites <https://doi.org/10.25935/1fqm-fs07> ;
+    ns1:citesForInformation <https://doi.org/10.25935/1fqm-fs07> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/1fqm-fs07> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4688-6575> ;
+    dcterms:hasPart <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/ras0-er93> ;
+    dcterms:publisher "PADC" ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1978 to December 1990" ;
+    ns1:providesDataFor <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/gh59-py87> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/403b-va51> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/gxzf-zt33> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/ras0-er93> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1fqm-fs07> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/prex-bpth> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1fqm-fs07> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1fqm-fs07> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/cmqb-jj10> ;
+    rdf:predicate dcterms:hasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3",
+        "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    rdf:predicate ns1:providesDataFor ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07> ;
+    prov:wasInformedBy "PADC" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1fqm-fs07> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.3389/fspas.2022.1049677> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1fqm-fs07> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/j.icarus.2022.115418> ;
+    prov:wasInformedBy "OpenCitations" .
+

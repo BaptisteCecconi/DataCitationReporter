@@ -1,0 +1,198 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1029/2021ja029425> dcterms:references <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.1029/2021ja030209> dcterms:references <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.1029/2024ja033056> dcterms:references <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.1029/2026ja035423> dcterms:references <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.25935/ayzp-1833> ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://doi.org/10.25935/prex-ztza> ns1:cites <https://doi.org/10.25935/wxv0-vr90> .
+
+<https://orcid.org/0000-0001-7130-232X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Whiter, Daniel" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0001-8164-5414> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Waters, James" .
+
+<https://orcid.org/0000-0002-2757-101X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Issautier, Karine" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0003-0635-7361> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jackman, Caitriona" .
+
+<https://orcid.org/0000-0003-4217-7333> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bonnin, Xavier" .
+
+<https://doi.org/10.1002/essoar.10510871.1> dcterms:references <https://doi.org/10.25935/wxv0-vr90> ;
+    ns1:cites <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2022ja030449> dcterms:references <https://doi.org/10.25935/wxv0-vr90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2025av001743> dcterms:references <https://doi.org/10.25935/wxv0-vr90> ;
+    ns1:cites <https://doi.org/10.25935/wxv0-vr90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.5194/npg-31-195-2024> dcterms:isPartOf <https://doi.org/10.25935/wxv0-vr90> ;
+    dcterms:references <https://doi.org/10.25935/wxv0-vr90> ;
+    ns1:citesForInformation <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/wxv0-vr90> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7130-232X>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:publisher "PADC/MASER" ;
+    dcterms:title "Wind/Waves flux density calibrated for Auroral Kilometric Radiation" ;
+    ns1:isCitedAsDataSourceBy <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/hfjx-xx26> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.25935/wxv0-vr90> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2022ja030449> ;
+    prov:wasInformedBy "NASA ADS",
+        "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2025av001743> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2026ja035423> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject <https://doi.org/10.5194/npg-31-195-2024> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.25935/prex-ztza> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2021ja030209> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.5194/npg-31-195-2024> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja033056> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.5194/npg-31-195-2024> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1029/2022ja030449> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1029/2025av001743> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1002/essoar.10510871.1> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2025av001743> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/m643-rz62> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.25935/wxv0-vr90> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:isCitedAsDataSourceBy ;
+    rdf:subject <https://doi.org/10.25935/ayzp-1833> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.1002/essoar.10510871.1> ;
+    prov:wasInformedBy "Openaire Graph Links v3",
+        "Openaire Scholexplorer v3" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2021ja029425> ;
+    prov:wasInformedBy "NASA ADS" .
+

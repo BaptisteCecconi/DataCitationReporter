@@ -1,0 +1,141 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1016/j.icarus.2022.115228> dcterms:references <https://doi.org/10.17189/1519059> .
+
+<https://doi.org/10.1029/2020je006496> dcterms:references <https://doi.org/10.17189/1519059> .
+
+<https://doi.org/10.48550/arxiv.1205.2502> dcterms:references <https://doi.org/10.17189/1519059> .
+
+<https://doi.org/10.48550/arxiv.1312.4478> dcterms:references <https://doi.org/10.17189/1519059> .
+
+<https://doi.org/10.3847/1538-4357/ae4518> dcite:cites <https://doi.org/10.17189/1519059> ;
+    dcite:references <https://doi.org/10.17189/1519059> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2024ja032826> dcterms:references <https://doi.org/10.17189/1519059> ;
+    dcite:cites <https://doi.org/10.17189/1519059> ;
+    dcite:references <https://doi.org/10.17189/1519059> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2024ja033560> dcterms:references <https://doi.org/10.17189/1519059> ;
+    dcite:cites <https://doi.org/10.17189/1519059> ;
+    dcite:references <https://doi.org/10.17189/1519059> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/1538-4357/adce06> dcterms:references <https://doi.org/10.17189/1519059> ;
+    dcite:cites <https://doi.org/10.17189/1519059> ;
+    dcite:references <https://doi.org/10.17189/1519059> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17189/1519059> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "DR. WILLIAM S. KURTH" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "CASSINI V/E/J/S/SS RPWS CALIBRATED LOW RATE FULL RES V1.0" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/ae4518> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/adce06> ;
+    prov:wasInformedBy "DataCite Commons",
+        "OpenAIRE Graph (via Crossref, OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/adce06> ;
+    prov:wasInformedBy "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.1029/2024ja033560> ;
+    prov:wasInformedBy "DataCite Commons",
+        "OpenAIRE Graph (via Crossref, OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja032826> ;
+    prov:wasInformedBy "NASA ADS",
+        "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.1029/2024ja032826> ;
+    prov:wasInformedBy "DataCite Commons",
+        "OpenAIRE Graph (via Crossref, OpenCitations)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.48550/arxiv.1312.4478> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja033560> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.48550/arxiv.1205.2502> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja033560> ;
+    prov:wasInformedBy "NASA ADS",
+        "OpenCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/adce06> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1029/2020je006496> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:references ;
+    rdf:subject <https://doi.org/10.1029/2024ja032826> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcite:cites ;
+    rdf:subject <https://doi.org/10.3847/1538-4357/ae4518> ;
+    prov:wasInformedBy "DataCite Commons",
+        "OpenAIRE Graph (via Crossref)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.17189/1519059> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/j.icarus.2022.115228> ;
+    prov:wasInformedBy "NASA ADS" .
+

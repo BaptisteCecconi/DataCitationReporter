@@ -1,0 +1,62 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.1051/0004-6361/202555183> ns1:citesForInformation <https://doi.org/10.25935/7a1s-rf17> .
+
+<https://doi.org/10.48550/arxiv.2503.18733> ns1:cites <https://doi.org/10.25935/7a1s-rf17> .
+
+<https://orcid.org/0000-0001-5294-2890> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Mauduit, Emilie" .
+
+<https://orcid.org/0000-0001-9635-7407> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://orcid.org/0000-0002-9552-8822> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Louis, Corentin" .
+
+<https://orcid.org/0000-0003-0432-403X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Girard, Julien N." .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.25935/7a1s-rf17> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-5294-2890>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-0432-403X>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "PADC" ;
+    dcterms:title "Pre-processed data from the NenuFAR Key Project 07 observations of Jupiter" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/7a1s-rf17> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.1051/0004-6361/202555183> ;
+    prov:wasInformedBy "CrossRef DataCitations" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/7a1s-rf17> ;
+    rdf:predicate ns1:cites ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2503.18733> ;
+    prov:wasInformedBy "Openaire Scholexplorer v3" .
+

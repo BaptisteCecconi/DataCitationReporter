@@ -1,0 +1,176 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://orcid.org/0000-0002-9290-5960> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jameson SR Jolles" .
+
+<https://orcid.org/0009-0008-8172-3628> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bryanne M. Gordon" .
+
+<https://doi.org/10.1016/j.jvolgeores.2026.108638> dcterms:references <https://doi.org/10.60520/ieda/114473> .
+
+<https://doi.org/10.60520/ieda/114473> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Rebecca A Lange" ],
+        <https://orcid.org/0000-0002-9290-5960>,
+        <https://orcid.org/0009-0008-8172-3628> ;
+    dcterms:publisher "Interdisciplinary Earth Data Alliance (IEDA)" ;
+    dcterms:title "Major- and trace-element analyses of high silica rhyolites and associated mineral phases from Glass Mountain in Long Valley volcanic field, California" ;
+    ns1:citesForInformation <https://doi.org/10.58052/iegm10001>,
+        <https://doi.org/10.58052/iegm10002>,
+        <https://doi.org/10.58052/iegm10003>,
+        <https://doi.org/10.58052/iegm10004>,
+        <https://doi.org/10.58052/iegm10005>,
+        <https://doi.org/10.58052/iegm10006>,
+        <https://doi.org/10.58052/iegm10007>,
+        <https://doi.org/10.58052/iegm10008>,
+        <https://doi.org/10.58052/iegm10009>,
+        <https://doi.org/10.58052/iegm10010>,
+        <https://doi.org/10.58052/iegm10011>,
+        <https://doi.org/10.58052/iegm10012>,
+        <https://doi.org/10.58052/iegm10013>,
+        <https://doi.org/10.58052/iegm10014>,
+        <https://doi.org/10.58052/iegm10015>,
+        <https://doi.org/10.58052/iegm10016>,
+        <https://doi.org/10.58052/iegm10017>,
+        <https://doi.org/10.58052/iegm10018>,
+        <https://doi.org/10.58052/iegm10019> ;
+    ns1:isCitedForInformationBy <https://doi.org/10.1016/j.jvolgeores.2026.108638> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10006> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1016/j.jvolgeores.2026.108638> ;
+    rdf:predicate ns1:isCitedForInformationBy ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10009> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10011> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10010> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10018> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10003> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10007> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10013> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10008> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10016> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10017> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10005> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.60520/ieda/114473> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <https://doi.org/10.1016/j.jvolgeores.2026.108638> ;
+    prov:wasInformedBy "NASA ADS" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10015> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10014> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10004> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10019> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10001> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10012> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.58052/iegm10002> ;
+    rdf:predicate ns1:citesForInformation ;
+    rdf:subject <https://doi.org/10.60520/ieda/114473> ;
+    prov:wasInformedBy "Interdisciplinary Earth Data Alliance (IEDA)" .
+

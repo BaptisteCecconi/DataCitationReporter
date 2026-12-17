@@ -1,0 +1,4121 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ivoarel: <http://www.ivoa.net/rdf/voresource/relationship_type#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/08gz-md45> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Hoang, Sang" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "PROPOSITION D'ARCHIVAGE AU CDPP DES DONNEES RADIO WIND/WAVES" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/2c77-hw41> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Fiche provenance" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/2q7f-q189> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN NDA JunoN EDR Dataset Specification" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/4ztj-0s14> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Hoang, Sang" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Description of Wind/Waves/RAD1 L3 Direction-Finding (DF) data production" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/57j1-he11> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7269-5997>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Je souhaite créer mon identifiant ORCID" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/6p7v-4208> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Brooke, John" ],
+        [ a foaf:Person ;
+            foaf:name "Richards, Philip J." ],
+        [ a foaf:Person ;
+            foaf:name "Bentley, Robert D." ],
+        <https://orcid.org/0000-0001-6565-2921>,
+        <https://orcid.org/0000-0001-9426-8558>,
+        <https://orcid.org/0000-0001-9745-0400>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-1009-7163>,
+        <https://orcid.org/0000-0002-2980-1659>,
+        <https://orcid.org/0000-0002-5177-6875>,
+        <https://orcid.org/0000-0002-5422-1963>,
+        <https://orcid.org/0000-0003-3323-7488> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "HELIO, a powerful tool for Space Weather Science" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/7a1s-rf17> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-5294-2890>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-0432-403X>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Pre-processed data from the NenuFAR Key Project 07 observations of Jupiter" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/awq6-gj80> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8809-4563>,
+        <https://orcid.org/0000-0002-8693-9398>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Jupiter radio emissions identified in the Juno/Waves observations (Version 02)" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/bw9r-n353> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6172-5062>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-1948-5426>,
+        <https://orcid.org/0000-0003-4217-7333>,
+        <https://orcid.org/0000-0003-4688-6575> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "STEREO/Waves/LFR-HFR L2 Dataset" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/bync-2m17> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6172-5062>,
+        <https://orcid.org/0000-0001-6185-3945>,
+        <https://orcid.org/0000-0001-7901-9545>,
+        <https://orcid.org/0000-0001-8010-8879>,
+        <https://orcid.org/0000-0002-0945-8996>,
+        <https://orcid.org/0000-0002-2002-1701>,
+        <https://orcid.org/0000-0002-2526-6724>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-4217-7333>,
+        <https://orcid.org/0009-0008-6814-4170> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Solar Type-III radio bursts identified in the Solar Orbiter/RPW observations" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/cryn-2s17> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Les bonnes pratiques en matière de DOI à l'Observatoire de Paris" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/dgk9-g733> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "VESPA-Hub Repository Architecture" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/egne-vz52> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4016-8241>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0003-0271-9839> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "SOLER/NenuSun Preview Dataset" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/k89j-xm32> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Prangé, Renée" ],
+        <https://orcid.org/0000-0001-5753-0991>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Jupiter magnetic field polar projections database : application to Juno" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/m5cq-f460> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Peccoux, Thibault" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8606-2645>,
+        <https://orcid.org/0000-0003-0271-9839>,
+        <https://orcid.org/0000-0003-4475-0930> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Semantic Segmentation of Solar Radio Spikes at Low Frequencies: SpikeNet Data Samples" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/njwh-r040> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4706-5202> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN ECube Data Format Specification" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/p90x-ty59> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Digital Object Identifiers for VESPA" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/txyh-0732> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Nguyen, Quynh Nhu" ],
+        [ a foaf:Person ;
+            foaf:name "Hoang, Sang" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "WIND-WAVES DATA in Meudon" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/vjd1-6j40> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Des principes? Pour quoi FAIR?" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/vps6-jb33> a dcmitype:Text,
+        schema:Report ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Sitruck, Lucien" ],
+        [ a foaf:Person ;
+            foaf:name "Manning, Robert" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "The GGS/WIND/Waves experience" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/w53s-4g27> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "VESPA Data provider on-boarding process" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/xgw2-an52> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8809-4563>,
+        <https://orcid.org/0000-0002-8693-9398>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Jupiter radio emissions identified in the Juno/Waves observations (Version 2.1)" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/yvm9-gk52> a dcmitype:Service,
+        schema:Service ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renie, Christian" ],
+        <https://orcid.org/0000-0002-0156-8162> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "BASS2000 Solar survey archive" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+dcterms:isReferencedBy a rdf:Statement ;
+    rdf:object <http://hdl.handle.net/11104/0333602>,
+        <http://hdl.handle.net/1983/fd9af6c9-8bba-44c8-82ac-6cfbbbfb4b13>,
+        <http://hdl.handle.net/2027.42/95429>,
+        <http://hdl.handle.net/2066/103622>,
+        <http://hdl.handle.net/2381/18723>,
+        <http://hdl.handle.net/https://repository.ubn.ru.nl/handle/2066/103622>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1004.2447>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1501.01139>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1709.04386>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1808.08055>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2102.07588>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2108.10161>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2110.12713>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2203.10797>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2307.04615>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2309.03620>,
+        <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1002/esp.4739>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_4>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1007/bf00751331>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.pss.2012.08.004>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2009ja014262>,
+        <https://doi.org/10.1029/2011ja017333>,
+        <https://doi.org/10.1029/2020ja028138>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.1029/2022ja030449>,
+        <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023gl105318>,
+        <https://doi.org/10.1029/2023gl106652>,
+        <https://doi.org/10.1029/2023ja03128>,
+        <https://doi.org/10.1029/2023ja031287>,
+        <https://doi.org/10.1029/2023ja031363>,
+        <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.1029/2023ja031926>,
+        <https://doi.org/10.1029/2025av001743>,
+        <https://doi.org/10.1029/2025ja034328>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1038/s41467-023-41617-8>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1051/0004-6361/202346913>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.1109/tap.2019.2929322>,
+        <https://doi.org/10.1142/s2251171712500043>,
+        <https://doi.org/10.13140/rg.2.2.34006.98880>,
+        <https://doi.org/10.1553/pre8s45>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.17189/1519614>,
+        <https://doi.org/10.17189/1519708>,
+        <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.24400/802406/mbdb-0ep4>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.25935/zzv2-pe64>,
+        <https://doi.org/10.3389/fspas.2022.1049677>,
+        <https://doi.org/10.3389/fspas.2022.800279>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://doi.org/10.3847/1538-4357/ac34ed>,
+        <https://doi.org/10.3847/1538-4357/ac610a>,
+        <https://doi.org/10.3847/1538-4365/acdd79>,
+        <https://doi.org/10.3847/2041-8213/ad4be7>,
+        <https://doi.org/10.3847/psj/ad0cbc>,
+        <https://doi.org/10.48550/arxiv.1004.2447>,
+        <https://doi.org/10.48550/arxiv.1501.01139>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.1709.04386>,
+        <https://doi.org/10.48550/arxiv.1808.08055>,
+        <https://doi.org/10.48550/arxiv.2011.12139>,
+        <https://doi.org/10.48550/arxiv.2102.07588>,
+        <https://doi.org/10.48550/arxiv.2108.10161>,
+        <https://doi.org/10.48550/arxiv.2110.12713>,
+        <https://doi.org/10.48550/arxiv.2203.10797>,
+        <https://doi.org/10.48550/arxiv.2307.04615>,
+        <https://doi.org/10.48550/arxiv.2309.03620>,
+        <https://doi.org/10.5194/egusphere-egu22-2270>,
+        <https://doi.org/10.5194/egusphere-egu22-8637>,
+        <https://doi.org/10.5281/zenodo.831504>,
+        <https://doi.org/10.5281/zenodo.831505>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d>,
+        <https://doi.org/10.60692/1kvzq-9dm16>,
+        <https://doi.org/10.60692/7j6wv-f5x32>,
+        <https://doi.org/10.60692/g2ea7-y7n62>,
+        <https://doi.org/10.60692/x88gk-zf310>,
+        <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> ;
+    rdf:predicate dcterms:isReferencedBy ;
+    rdf:subject <https://doi.org/10.25935/04q0-t518>,
+        <https://doi.org/10.25935/1fqm-fs07>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/3era-cw50>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/4fm1-xh69>,
+        <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/4tak-5225>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/6ghg-sk80>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/8may-4320>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/9txj-f095>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/dz99-s514>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/e556-gm25>,
+        <https://doi.org/10.25935/f86c-as08>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/fwtq-v202>,
+        <https://doi.org/10.25935/h5np-2m47>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/hegh-1r24>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/pbpe-bf82>,
+        <https://doi.org/10.25935/prex-4zim>,
+        <https://doi.org/10.25935/prex-6lgd>,
+        <https://doi.org/10.25935/prex-mp08>,
+        <https://doi.org/10.25935/prex-mz59>,
+        <https://doi.org/10.25935/prex-tr41>,
+        <https://doi.org/10.25935/prex-yytu>,
+        <https://doi.org/10.25935/prex-zf77>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/qs04-fv42>,
+        <https://doi.org/10.25935/qwpa-7t05>,
+        <https://doi.org/10.25935/r11g-6j63>,
+        <https://doi.org/10.25935/t033-qs72>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/txka-y235>,
+        <https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/10.25935/wz47-tm17>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/yawf-af18>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.25935/zzv2-pe64> ;
+    prov:wasInformedBy "Crossref_EventData",
+        "OpenCitation",
+        "scholexplorer" .
+
+dcterms:references a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/04q0-t518>,
+        <https://doi.org/10.25935/1fqm-fs07>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/3era-cw50>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/4fm1-xh69>,
+        <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/4tak-5225>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/6ghg-sk80>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/8may-4320>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/9txj-f095>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/dz99-s514>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/e556-gm25>,
+        <https://doi.org/10.25935/f86c-as08>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/fwtq-v202>,
+        <https://doi.org/10.25935/h5np-2m47>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/hegh-1r24>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/pbpe-bf82>,
+        <https://doi.org/10.25935/prex-4zim>,
+        <https://doi.org/10.25935/prex-6lgd>,
+        <https://doi.org/10.25935/prex-mp08>,
+        <https://doi.org/10.25935/prex-mz59>,
+        <https://doi.org/10.25935/prex-tr41>,
+        <https://doi.org/10.25935/prex-yytu>,
+        <https://doi.org/10.25935/prex-zf77>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/qs04-fv42>,
+        <https://doi.org/10.25935/qwpa-7t05>,
+        <https://doi.org/10.25935/r11g-6j63>,
+        <https://doi.org/10.25935/t033-qs72>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/txka-y235>,
+        <https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/10.25935/wz47-tm17>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/yawf-af18>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.25935/zzv2-pe64> ;
+    rdf:predicate dcterms:references ;
+    rdf:subject <http://hdl.handle.net/11104/0333602>,
+        <http://hdl.handle.net/1983/fd9af6c9-8bba-44c8-82ac-6cfbbbfb4b13>,
+        <http://hdl.handle.net/2027.42/95429>,
+        <http://hdl.handle.net/2066/103622>,
+        <http://hdl.handle.net/2381/18723>,
+        <http://hdl.handle.net/https://repository.ubn.ru.nl/handle/2066/103622>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1004.2447>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1501.01139>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1709.04386>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1808.08055>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2102.07588>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2108.10161>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2110.12713>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2203.10797>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2307.04615>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2309.03620>,
+        <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1002/esp.4739>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_4>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1007/bf00751331>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.pss.2012.08.004>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2009ja014262>,
+        <https://doi.org/10.1029/2011ja017333>,
+        <https://doi.org/10.1029/2020ja028138>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.1029/2022ja030449>,
+        <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023gl105318>,
+        <https://doi.org/10.1029/2023gl106652>,
+        <https://doi.org/10.1029/2023ja03128>,
+        <https://doi.org/10.1029/2023ja031287>,
+        <https://doi.org/10.1029/2023ja031363>,
+        <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.1029/2023ja031926>,
+        <https://doi.org/10.1029/2025av001743>,
+        <https://doi.org/10.1029/2025ja034328>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1038/s41467-023-41617-8>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1051/0004-6361/202346913>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.1109/tap.2019.2929322>,
+        <https://doi.org/10.1142/s2251171712500043>,
+        <https://doi.org/10.13140/rg.2.2.34006.98880>,
+        <https://doi.org/10.1553/pre8s45>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.17189/1519614>,
+        <https://doi.org/10.17189/1519708>,
+        <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.24400/802406/mbdb-0ep4>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.25935/zzv2-pe64>,
+        <https://doi.org/10.3389/fspas.2022.1049677>,
+        <https://doi.org/10.3389/fspas.2022.800279>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://doi.org/10.3847/1538-4357/ac34ed>,
+        <https://doi.org/10.3847/1538-4357/ac610a>,
+        <https://doi.org/10.3847/1538-4365/acdd79>,
+        <https://doi.org/10.3847/2041-8213/ad4be7>,
+        <https://doi.org/10.3847/psj/ad0cbc>,
+        <https://doi.org/10.48550/arxiv.1004.2447>,
+        <https://doi.org/10.48550/arxiv.1501.01139>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.1709.04386>,
+        <https://doi.org/10.48550/arxiv.1808.08055>,
+        <https://doi.org/10.48550/arxiv.2011.12139>,
+        <https://doi.org/10.48550/arxiv.2102.07588>,
+        <https://doi.org/10.48550/arxiv.2108.10161>,
+        <https://doi.org/10.48550/arxiv.2110.12713>,
+        <https://doi.org/10.48550/arxiv.2203.10797>,
+        <https://doi.org/10.48550/arxiv.2307.04615>,
+        <https://doi.org/10.48550/arxiv.2309.03620>,
+        <https://doi.org/10.5194/egusphere-egu22-2270>,
+        <https://doi.org/10.5194/egusphere-egu22-8637>,
+        <https://doi.org/10.5281/zenodo.831504>,
+        <https://doi.org/10.5281/zenodo.831505>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d>,
+        <https://doi.org/10.60692/1kvzq-9dm16>,
+        <https://doi.org/10.60692/7j6wv-f5x32>,
+        <https://doi.org/10.60692/g2ea7-y7n62>,
+        <https://doi.org/10.60692/x88gk-zf310>,
+        <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> ;
+    prov:wasInformedBy "Crossref_EventData",
+        "OpenCitation",
+        "scholexplorer" .
+
+dcite:Cites a rdf:Statement ;
+    rdf:object <http://aspbooks.org/publications/347/029.pdf>,
+        <https://doi.org/10.1002/2016gl072454>,
+        <https://doi.org/10.1002/2017gl072850>,
+        <https://doi.org/10.1002/2017gl072889>,
+        <https://doi.org/10.1002/2017gl072923>,
+        <https://doi.org/10.1002/2017gl073036>,
+        <https://doi.org/10.1002/2017gl073180>,
+        <https://doi.org/10.1002/jgra.50164>,
+        <https://doi.org/10.1007/s00159-006-0001-y>,
+        <https://doi.org/10.1007/s10712-018-9496-9>,
+        <https://doi.org/10.1007/s11207-005-8272-4>,
+        <https://doi.org/10.1007/s11207-015-0799-4>,
+        <https://doi.org/10.1007/s11207-020-01741-w>,
+        <https://doi.org/10.1007/s11207-020-01754-5>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1007/s11214-007-9298-8>,
+        <https://doi.org/10.1007/s11214-013-0025-3>,
+        <https://doi.org/10.1007/s11214-013-9990-9>,
+        <https://doi.org/10.1007/s11214-014-0040-z>,
+        <https://doi.org/10.1007/s11214-014-0094-y>,
+        <https://doi.org/10.1007/s11214-017-0334-z>,
+        <https://doi.org/10.1007/s11214-017-0396-y>,
+        <https://doi.org/10.1007/s11214-017-0429-6>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1016/0032-0633(94)90052-3>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.icarus.2021.114661>,
+        <https://doi.org/10.1016/j.pss.2006.05.016>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1017/9781108769914.>,
+        <https://doi.org/10.1017/cbo9780511564574.009>,
+        <https://doi.org/10.1029/1998gl900193>,
+        <https://doi.org/10.1029/2000rs002523>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2005gl022648>,
+        <https://doi.org/10.1029/2007ja012573>,
+        <https://doi.org/10.1029/2007ja012592>,
+        <https://doi.org/10.1029/2007ja012856>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2007ja012970>,
+        <https://doi.org/10.1029/2008gl033656>,
+        <https://doi.org/10.1029/2008ja013464>,
+        <https://doi.org/10.1029/2008ja013830>,
+        <https://doi.org/10.1029/2009ja014176>,
+        <https://doi.org/10.1029/2009ja014262>,
+        <https://doi.org/10.1029/2009ja014847>,
+        <https://doi.org/10.1029/2010gl043415>,
+        <https://doi.org/10.1029/2010gl044940>,
+        <https://doi.org/10.1029/2010ja016195>,
+        <https://doi.org/10.1029/2018gl078973>,
+        <https://doi.org/10.1029/2018gl081227>,
+        <https://doi.org/10.1029/2019gl082951>,
+        <https://doi.org/10.1029/2019gl084799>,
+        <https://doi.org/10.1029/2019ja027699>,
+        <https://doi.org/10.1029/2020av00027510.1002/essoar.10502511.2>,
+        <https://doi.org/10.1029/2020gl088432>,
+        <https://doi.org/10.1029/2020gl089267>,
+        <https://doi.org/10.1029/2020gl090021>,
+        <https://doi.org/10.1029/2020gl09002110.1002/essoar.10503834.1>,
+        <https://doi.org/10.1029/2020ja028138>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.1029/2021ja02943510.1002/essoar.10506795.1>,
+        <https://doi.org/10.1029/2021ja029894>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.1029/2021je007055>,
+        <https://doi.org/10.1029/2022ja030334>,
+        <https://doi.org/10.1029/2022ja030416>,
+        <https://doi.org/10.1029/2022ja030418>,
+        <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023gl103456>,
+        <https://doi.org/10.1029/2023gl106652>,
+        <https://doi.org/10.1029/2023ja031363>,
+        <https://doi.org/10.1029/2023ja031985>,
+        <https://doi.org/10.1029/2023ja032280>,
+        <https://doi.org/10.1029/2024gl114447>,
+        <https://doi.org/10.1029/2024ja032422>,
+        <https://doi.org/10.1029/2024ja032826>,
+        <https://doi.org/10.1029/2024ja033241>,
+        <https://doi.org/10.1029/2025gl114876>,
+        <https://doi.org/10.1029/2025ja034007>,
+        <https://doi.org/10.1029/2025ja034328>,
+        <https://doi.org/10.1029/91gl02938>,
+        <https://doi.org/10.1029/92ja02309>,
+        <https://doi.org/10.1029/93ja02908>,
+        <https://doi.org/10.1029/93je00536>,
+        <https://doi.org/10.1029/95gl00702>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/97ja03689>,
+        <https://doi.org/10.1029/97ja03726>,
+        <https://doi.org/10.1029/98je01323>,
+        <https://doi.org/10.1029/gl009i009p01120>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1029/ja080i019p02751>,
+        <https://doi.org/10.1029/ja081i019p03368>,
+        <https://doi.org/10.1029/ja087ia07p05140>,
+        <https://doi.org/10.1029/ja088ia08p06189>,
+        <https://doi.org/10.1029/ja090ia10p09663>,
+        <https://doi.org/10.1029/ja091ia12p13732>,
+        <https://doi.org/10.1029/ja095ia12p21273>,
+        <https://doi.org/10.1029/jz060i002p00213>,
+        <https://doi.org/10.1029/rs019i002p00543>,
+        <https://doi.org/10.1038/157047b0>,
+        <https://doi.org/10.1038/2031008a0>,
+        <https://doi.org/10.1038/302385a0>,
+        <https://doi.org/10.1038/328391a0>,
+        <https://doi.org/10.1038/s41467-023-41617-8>,
+        <https://doi.org/10.1051/0004-6361/201423927>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201732298>,
+        <https://doi.org/10.1051/0004-6361/201834510>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202140427>,
+        <https://doi.org/10.1051/0004-6361:20010516>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1063/1.863148>,
+        <https://doi.org/10.1086/157120>,
+        <https://doi.org/10.1086/170582>,
+        <https://doi.org/10.1086/498499>,
+        <https://doi.org/10.1086/668121>,
+        <https://doi.org/10.1088/1538-3873/acc68e>,
+        <https://doi.org/10.1088/1674-4527/17/9/97>,
+        <https://doi.org/10.1088/1674-4527/21/8/187>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.1093/mnras/stx1136>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.1098/rspa.1952.0207>,
+        <https://doi.org/10.1103/physrevlett.99.015003>,
+        <https://doi.org/10.1109/apemc.2013.7360669>,
+        <https://doi.org/10.1109/icatt.2015.7136773>,
+        <https://doi.org/10.1109/tap.2019.2927841>,
+        <https://doi.org/10.1109/tap.2019.2929322>,
+        <https://doi.org/10.1126/science.212.4491.239>,
+        <https://doi.org/10.1126/science.215.4532.582>,
+        <https://doi.org/10.1126/science.aat2027>,
+        <https://doi.org/10.1142/s2251171712500043>,
+        <https://doi.org/10.1146/annurev.aa.04.090166.001333>,
+        <https://doi.org/10.1163/156939391x00257>,
+        <https://doi.org/10.15407/rpra26.01.074>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.17189/1519711>,
+        <https://doi.org/10.17189/1522461>,
+        <https://doi.org/10.17189/2775-4623>,
+        <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.25546/103097>,
+        <https://doi.org/10.25546/103098>,
+        <https://doi.org/10.25546/103099>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/y0f3-9n63>,
+        <https://doi.org/10.3389/fspas.2023.1091967>,
+        <https://doi.org/10.3390/electronics14010031>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://doi.org/10.3847/1538-4357/ad6307>,
+        <https://doi.org/10.3847/2041-8213/ab9abc>,
+        <https://doi.org/10.48550/arxiv.1210.4972>,
+        <https://doi.org/10.48550/arxiv.2011.12139>,
+        <https://doi.org/10.5194/angeo-40-485-2022>,
+        <https://doi.org/10.5281/zenodo.10869371>,
+        <https://doi.org/10.5281/zenodo.17694163>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d>,
+        <https://doi.org/10.57350/jesa.215>,
+        <https://doi.org/https://doi.org/10.1002/esp.4739>,
+        <https://doi.org/https://doi.org/10.1029/2006gl027090>,
+        <https://doi.org/https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/https://doi.org/10.1029/2018gl078020>,
+        <https://doi.org/https://doi.org/10.1029/2019ja027545>,
+        <https://doi.org/https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/https://doi.org/10.1029/2021ja030209>,
+        <https://doi.org/https://doi.org/10.1029/2022ja030449>,
+        <https://ivoa.net/documents/ucd1+/>,
+        <https://www.ursi-france.org/fileadmin/journees_scient/docs_journees_2013/data/articles/000057.pdf> ;
+    rdf:predicate dcite:Cites ;
+    rdf:subject <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/4fm1-xh69>,
+        <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/f86c-as08>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/prex-4zim>,
+        <https://doi.org/10.25935/prex-6lgd>,
+        <https://doi.org/10.25935/prex-mp08>,
+        <https://doi.org/10.25935/prex-mz59>,
+        <https://doi.org/10.25935/prex-tr41>,
+        <https://doi.org/10.25935/prex-yytu>,
+        <https://doi.org/10.25935/prex-zf77>,
+        <https://doi.org/10.25935/txka-y235> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:Continues a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/hfjx-xx26> ;
+    rdf:predicate dcite:Continues ;
+    rdf:subject <https://doi.org/10.25935/m643-rz62> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:Documents a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/qrmq-x194> ;
+    rdf:predicate dcite:Documents ;
+    rdf:subject <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/qs04-fv42>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:HasPart a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6d16-bm97>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/d1h2-z977>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <spase://vspo/numericaldata/voyager1/pra/jupiter/pt48s>,
+        <spase://vspo/numericaldata/voyager1/pra/jupiter/pt6s>,
+        <spase://vspo/numericaldata/voyager1/pra/saturn/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/jupiter/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/jupiter/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt0.6s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/saturn/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt0.6s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt6s> ;
+    rdf:predicate dcite:HasPart ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/pk0t-5w59> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsCitedBy a rdf:Statement ;
+    rdf:object <https://doi.org/10.3389/fspas.2022.1049677> ;
+    rdf:predicate dcite:IsCitedBy ;
+    rdf:subject <https://doi.org/10.25935/6068-8528> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsCollectedBy a rdf:Statement ;
+    rdf:object <https://ivoa.net/rdf/facility/#nancay-decameter-array>,
+        <https://ivoa.net/rdf/facility/#nancay-decameter-interferometer> ;
+    rdf:predicate dcite:IsCollectedBy ;
+    rdf:subject <https://doi.org/10.25935/1fqm-fs07>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/pbpe-bf82>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/qs04-fv42>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/zzv2-pe64> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsCompiledBy a rdf:Statement ;
+    rdf:object <https://doi.org/10.5281/zenodo.17047296> ;
+    rdf:predicate dcite:IsCompiledBy ;
+    rdf:subject <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsDerivedFrom a rdf:Statement ;
+    rdf:object <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1007/978-3-319-55333-7_22>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.17189/1519608>,
+        <https://doi.org/10.17189/1519614>,
+        <https://doi.org/10.17189/1519681>,
+        <https://doi.org/10.17189/1519708>,
+        <https://doi.org/10.17189/1520498>,
+        <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.5281/zenodo.4292002>,
+        <https://doi.org/https://doi.org/10.25935/wxv0-vr90>,
+        <https://doi.org/https://doi.org/10.25935/yawf-af18>,
+        <https://doi.org/https://doi.org/10.3847/2041-8213/ad4be7>,
+        <https://doi.org/https://doi.org/10.57745/weafzk>,
+        <https://ui.adsabs.harvard.edu/abs/1993a&as...98..529l> ;
+    rdf:predicate dcite:IsDerivedFrom ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/f86c-as08>,
+        <https://doi.org/10.25935/fwtq-v202>,
+        <https://doi.org/10.25935/hegh-1r24>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/mnqv-zc98>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsDescribedBy a rdf:Statement ;
+    rdf:object <https://arxiv.org/abs/2003.12479>,
+        <https://doi.org/10.1002/2013ja019199>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2011ja017333>,
+        <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.1029/2021ja029780>,
+        <https://doi.org/10.1553/pre7s39>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://ui.adsabs.harvard.edu/abs/2019agufmsm33f3271m/abstract>,
+        <https://www.ursi-france.org/fileadmin/journees_scient/docs_journees_2013/data/articles/000057.pdf> ;
+    rdf:predicate dcite:IsDescribedBy ;
+    rdf:subject <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/4tak-5225>,
+        <https://doi.org/10.25935/6d16-bm97>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/fwtq-v202>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/wz47-tm17>,
+        <https://doi.org/10.25935/x1yw-1w68> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsDocumentedBy a rdf:Statement ;
+    rdf:object <https://doi.org/10.1007/bf00751331>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/6ghg-sk80>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://ui.adsabs.harvard.edu/abs/1980ssi.....5..161m> ;
+    rdf:predicate dcite:IsDocumentedBy ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/h5np-2m47>,
+        <https://doi.org/10.25935/hegh-1r24>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/pbpe-bf82>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.25935/zzv2-pe64> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsNewVersionOf a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/h5np-2m47>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/pqtn-6w68> ;
+    rdf:predicate dcite:IsNewVersionOf ;
+    rdf:subject <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/7jj8-v683>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/fwtq-v202>,
+        <https://doi.org/10.25935/hegh-1r24> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsObsoletedBy a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/fwtq-v202> ;
+    rdf:predicate dcite:IsObsoletedBy ;
+    rdf:subject <https://doi.org/10.25935/6jg4-mk86> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsPartOf a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/prex-4607> ;
+    rdf:predicate dcite:IsPartOf ;
+    rdf:subject <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6d16-bm97>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/prex-4zim>,
+        <https://doi.org/10.25935/prex-6lgd>,
+        <https://doi.org/10.25935/prex-mp08>,
+        <https://doi.org/10.25935/prex-mz59>,
+        <https://doi.org/10.25935/prex-tr41>,
+        <https://doi.org/10.25935/prex-yytu>,
+        <https://doi.org/10.25935/prex-zf77>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsPreviousVersionOf a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.5281/zenodo.831505> ;
+    rdf:predicate dcite:IsPreviousVersionOf ;
+    rdf:subject <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsSourceOf a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/wxv0-vr90> ;
+    rdf:predicate dcite:IsSourceOf ;
+    rdf:subject <https://doi.org/10.25935/ayzp-1833> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:IsSupplementTo a rdf:Statement ;
+    rdf:object <https://arxiv.org/abs/2501.16180>,
+        <https://doi.org/10.1016/j.pss.2012.08.004>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.1029/2023ja03128>,
+        <https://doi.org/10.1051/0004-6361/202346913>,
+        <https://doi.org/10.3389/fspas.2022.800279>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://ui.adsabs.harvard.edu/abs/1981a&as...46..135l>,
+        <https://ui.adsabs.harvard.edu/abs/1983a&as...54..135l>,
+        <https://ui.adsabs.harvard.edu/abs/1989a&as...77..425l>,
+        <https://ui.adsabs.harvard.edu/abs/1990a&as...86..191l>,
+        <https://ui.adsabs.harvard.edu/abs/1993a&as...98..529l> ;
+    rdf:predicate dcite:IsSupplementTo ;
+    rdf:subject <https://doi.org/10.25935/04q0-t518>,
+        <https://doi.org/10.25935/2zbg-6s07>,
+        <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/8may-4320>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/dz99-s514>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/e556-gm25>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/yawf-af18>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    prov:wasInformedBy "ObsParis" .
+
+dcite:References a rdf:Statement ;
+    rdf:object <http://simbad.u-strasbg.fr/simbad/sim-basic?ident=ad+leo>,
+        <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2021ja030209>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1553/pre8s45>,
+        <https://doi.org/10.1553/pre8s455> ;
+    rdf:predicate dcite:References ;
+    rdf:subject <https://doi.org/10.25935/2zbg-6s07>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    prov:wasInformedBy "ObsParis" .
+
+ivoarel:Cites a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/1mh3-nn37>,
+        <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/4tak-5225>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/x859-th79>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84> ;
+    rdf:predicate ivoarel:Cites ;
+    rdf:subject <https://doi.org/10.1016/j.asr.2023.09.066>,
+        <https://doi.org/10.1016/j.icarus.2021.114661>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.3389/fspas.2022.1001166>,
+        <https://doi.org/10.48550/arxiv.2102.07588>,
+        <https://doi.org/10.48550/arxiv.2207.12454>,
+        <https://doi.org/10.48550/arxiv.2307.01747>,
+        <https://doi.org/10.48550/arxiv.2401.03769>,
+        <https://doi.org/10.48550/arxiv.2401.08471>,
+        <https://doi.org/10.48550/arxiv.2402.04822>,
+        <https://doi.org/10.48550/arxiv.2402.08590>,
+        <https://ui.adsabs.harvard.edu/abs/2023yCat.6158....0L> ;
+    prov:wasInformedBy "biblinks" .
+
+ivoarel:IsSupplementedBy a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/04q0-t518>,
+        <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/r11g-6j63>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    rdf:predicate ivoarel:IsSupplementedBy ;
+    rdf:subject <https://doi.org/10.1016/j.icarus.2021.114661>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1051/0004-6361/202346913>,
+        <https://doi.org/10.48550/arxiv.2102.07588> ;
+    prov:wasInformedBy "biblinks" .
+
+owl:sameAs a rdf:Statement ;
+    rdf:object <10.1029/2022gl099237>,
+        <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> ;
+    rdf:predicate owl:sameAs ;
+    rdf:subject <10.1029/2022gl099237>,
+        <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> ;
+    prov:wasInformedBy "PubMedCentral" .
+
+<https://doi.org/10.1016/j.asr.2023.09.066> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/6068-8528> .
+
+<https://doi.org/10.25935/7jj8-v683> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Individual Repository for VESPA Service Resource Descriptor in DaCHS" ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/pqtn-6w68> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/mnqv-zc98> a dcmitype:Software,
+        schema:SoftwareSourceCode ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8683-2657> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "NOIRE Sensitivity plots for Planetary Kilometric Radiation" ;
+    dcite:IsDerivedFrom <https://doi.org/https://doi.org/10.25935/yawf-af18>,
+        <https://doi.org/https://doi.org/10.57745/weafzk> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/pk0t-5w59> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "MASER Voyager-PRA Repository Collection" ;
+    dcite:HasPart <spase://vspo/numericaldata/voyager1/pra/jupiter/pt48s>,
+        <spase://vspo/numericaldata/voyager1/pra/jupiter/pt6s>,
+        <spase://vspo/numericaldata/voyager1/pra/saturn/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/jupiter/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/jupiter/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt0.6s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/neptune/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/saturn/pt6s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt0.6s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt48s>,
+        <spase://vspo/numericaldata/voyager2/pra/uranus/pt6s> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.3389/fspas.2022.1001166> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://doi.org/10.48550/arxiv.2207.12454> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.25935/zkxb-6c84> .
+
+<https://doi.org/10.48550/arxiv.2307.01747> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/4tak-5225> .
+
+<https://doi.org/10.48550/arxiv.2401.03769> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/1mh3-nn37>,
+        <https://doi.org/10.25935/x859-th79> .
+
+<https://doi.org/10.48550/arxiv.2401.08471> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/nhb2-wy29> .
+
+<https://doi.org/10.48550/arxiv.2402.04822> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/x1yw-1w68> .
+
+<https://doi.org/10.48550/arxiv.2402.08590> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/4tak-5225> .
+
+<https://orcid.org/0000-0000-0000-000> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Belov, A.",
+        "Reznichenko, A.",
+        "Selin, V.",
+        "Sidorchuk, M.",
+        "Stanislavsky, L." .
+
+<https://orcid.org/0000-0001-5052-3473> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Alvarado Gómez, Julián David" .
+
+<https://orcid.org/0000-0001-5294-2890> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Mauduit, Emilie" .
+
+<https://orcid.org/0000-0001-5559-684X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bonnin, Xavier" .
+
+<https://orcid.org/0000-0001-5753-0991> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Hess, Sebastien" .
+
+<https://orcid.org/0000-0001-5848-0180> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "González-Caniulef, Denis" .
+
+<https://orcid.org/0000-0001-6565-2921> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Roberts, Aaron" .
+
+<https://orcid.org/0000-0001-6826-2486> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Yao, Zhonghua" .
+
+<https://orcid.org/0000-0001-6921-868X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Vallat, Claire" .
+
+<https://orcid.org/0000-0001-7130-232X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Whiter, Daniel" .
+
+<https://orcid.org/0000-0001-7269-5997> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Tisserand, Louis" .
+
+<https://orcid.org/0000-0001-7478-6462> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Connerney, J. E. P." .
+
+<https://orcid.org/0000-0001-7901-9545> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Klein Wolt, Marc" .
+
+<https://orcid.org/0000-0001-8010-8879> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Kruk, Sandor" .
+
+<https://orcid.org/0000-0001-8277-9561> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Baskevitch, Claire-Alexandra" .
+
+<https://orcid.org/0000-0001-8683-2657> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Rouillé, Erwan" .
+
+<https://orcid.org/0000-0001-9177-8405> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Mays, Mona" .
+
+<https://orcid.org/0000-0001-9426-8558> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bocchialini, Karine" .
+
+<https://orcid.org/0000-0001-9745-0400> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Gallagher, Peter" .
+
+<https://orcid.org/0000-0002-0945-8996> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Musset, Sophie" .
+
+<https://orcid.org/0000-0002-1009-7163> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fox, Peter" .
+
+<https://orcid.org/0000-0002-1775-9692> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cognard, Ismaël" .
+
+<https://orcid.org/0000-0002-2002-1701> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Vecchio, Antonio" .
+
+<https://orcid.org/0000-0002-2067-1982> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Rothkaehl, H." .
+
+<https://orcid.org/0000-0002-2202-1967> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "bondonneau, louis" .
+
+<https://orcid.org/0000-0002-2526-6724> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Falcke, Heino" .
+
+<https://orcid.org/0000-0002-2542-9001> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Xu, Yan" .
+
+<https://orcid.org/0000-0002-2980-1659> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jacquey, Christian" .
+
+<https://orcid.org/0000-0002-3649-276X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Theureau, Gilles" .
+
+<https://orcid.org/0000-0002-4779-6232> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Webb, Nathalie" .
+
+<https://orcid.org/0000-0002-5112-7744> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Tokarsky, P." .
+
+<https://orcid.org/0000-0002-5177-6875> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Csillaghy, André" .
+
+<https://orcid.org/0000-0002-5422-1963> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Messerotti, Mauro" .
+
+<https://orcid.org/0000-0002-5513-4394> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "LOUIS, Corentin" .
+
+<https://orcid.org/0000-0002-6449-106X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Guillot, Sebastien" .
+
+<https://orcid.org/0000-0002-6658-2811> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jankowski, Fabian" .
+
+<https://orcid.org/0000-0002-7120-003X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Liu, Yuqi" .
+
+<https://orcid.org/0000-0002-7255-9052> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Litvinenko, G." .
+
+<https://orcid.org/0000-0002-7381-4713> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jian, Wang" .
+
+<https://orcid.org/0000-0002-7421-6555> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Wang, Mengmeng" .
+
+<https://orcid.org/0000-0002-8275-9963> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Shevchuk, M." .
+
+<https://orcid.org/0000-0002-8396-1434> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bubnov, I." .
+
+<https://orcid.org/0000-0002-8416-1375> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Morosan, Diana E." .
+
+<https://orcid.org/0000-0002-8606-2645> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Murphy, Pearse" .
+
+<https://orcid.org/0000-0002-9045-6030> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Muñoz Crego, Claudio" .
+
+<https://orcid.org/0000-0002-9049-8716> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Guillemot, Lucas" .
+
+<https://orcid.org/0000-0002-9243-7597> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Ryabov, V." .
+
+<https://orcid.org/0000-0002-9621-0365> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Moncuquet, Michel" .
+
+<https://orcid.org/0000-0003-0277-3253> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Sanchez-Cano, Beatriz" .
+
+<https://orcid.org/0000-0003-0696-4380> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Allegrini, F." .
+
+<https://orcid.org/0000-0003-1314-9632> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Collet, B." .
+
+<https://orcid.org/0000-0003-3323-7488> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Hurlburt, Neal" .
+
+<https://orcid.org/0000-0003-3461-5604> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Witasse, Olivier" .
+
+<https://orcid.org/0000-0003-3780-4953> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "O'Dwyer, Elizabeth Patricia" .
+
+<https://orcid.org/0000-0003-3790-8066> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Pétri, Jérôme" .
+
+<https://orcid.org/0000-0003-4267-0486> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Yao, Shuo" .
+
+<https://orcid.org/0000-0003-4420-047X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Stanislavsky, A." .
+
+<https://orcid.org/0000-0003-4781-7061> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Dorovskyy, V." .
+
+<https://orcid.org/0009-0008-6814-4170> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Pesini, Aikaterini" .
+
+<https://ror.org/035xkbk20> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aix-Marseille Université" .
+
+<https://ui.adsabs.harvard.edu/abs/2023yCat.6158....0L> biblink:scheme "bibcode" ;
+    ivoarel:Cites <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/ras0-er93> .
+
+<https://doi.org/10.25935/1mh3-nn37> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Data management plan GUIDE Observatoire de Paris" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/2zbg-6s07> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES AD Leonis Radio Emission Simulations Dataset" ;
+    dcite:IsSupplementTo <https://arxiv.org/abs/2501.16180> ;
+    dcite:References <http://simbad.u-strasbg.fr/simbad/sim-basic?ident=ad+leo> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/pqtn-6w68> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Individual Repository for VESPA Service Resource Descriptor in DaCHS" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/x859-th79> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Data Management Plan Template of Observatoire de Paris" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/y0f3-9n63> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-9552-8822> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES Jovian Radio Emission Simulations Dataset v11" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-6185-3945> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Krupar, Vratislav" .
+
+<https://orcid.org/0000-0001-6737-251X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Menietti, J. Douglas" .
+
+<https://orcid.org/0000-0001-6984-5640> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Long, Minyi" .
+
+<https://orcid.org/0000-0001-9977-824X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zakharenko, V." .
+
+<https://orcid.org/0000-0002-1322-7576> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Píša, D." .
+
+<https://orcid.org/0000-0002-2814-4036> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Imai, M." .
+
+<https://orcid.org/0000-0002-4016-8241> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Henry, Florence" .
+
+<https://orcid.org/0000-0002-4209-1479> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Taylor, Mark" .
+
+<https://orcid.org/0000-0002-6328-0041> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Magalhaes, Fabiola" .
+
+<https://orcid.org/0000-0002-6376-1144> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Masson, Sophie" .
+
+<https://orcid.org/0000-0002-6978-5956> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Yerin, S.",
+        "Yerin, Serge" .
+
+<https://orcid.org/0000-0003-0271-9839> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "briand, carine" .
+
+<https://orcid.org/0000-0003-0432-403X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Girard, Julien N." .
+
+<https://orcid.org/0000-0003-0934-0952> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Ulyanov, O." .
+
+<https://orcid.org/0000-0003-1948-5426> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "NGUYEN, Quynh Nhu",
+        "Nguyen, Quynh Nhu" .
+
+<https://orcid.org/0000-0003-1949-9625> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Konovalenko, A." .
+
+<https://orcid.org/0000-0003-3362-7996> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Griessmeier, Jean-Mathias" .
+
+<http://hdl.handle.net/11104/0333602> dcterms:references <https://doi.org/10.25935/8may-4320> ;
+    biblink:scheme "handle" .
+
+<http://hdl.handle.net/1983/fd9af6c9-8bba-44c8-82ac-6cfbbbfb4b13> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "handle" .
+
+<http://hdl.handle.net/2027.42/95429> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "handle" .
+
+<http://hdl.handle.net/2066/103622> dcterms:references <https://doi.org/10.25935/yawf-af18> ;
+    biblink:scheme "handle" .
+
+<http://hdl.handle.net/2381/18723> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "handle" .
+
+<http://hdl.handle.net/https://repository.ubn.ru.nl/handle/2066/103622> dcterms:references <https://doi.org/10.25935/yawf-af18> ;
+    biblink:scheme "handle" .
+
+<https://doi.org/10.1002/esp.4739> dcterms:references <https://doi.org/10.25935/4fm1-xh69> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1007/978-1-4020-2774-1_4> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023gl105318> dcterms:references <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031926> dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2025av001743> dcterms:references <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.13140/rg.2.2.34006.98880> dcterms:references <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/3era-cw50> a dcmitype:Text,
+        schema:Report ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Jérôme de la Noë " ],
+        [ a foaf:Person ;
+            foaf:name "Carlo Rosolen" ],
+        [ a foaf:Person ;
+            foaf:name "Jacqueline Couteret" ] ;
+    dcterms:isReferencedBy <https://doi.org/10.3847/1538-4357/ac34ed> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Etalonnage du Réseau Décamétrique II: Systèmes Electroniques" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/qwpa-7t05> a dcmitype:Software,
+        schema:SoftwareSourceCode ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4209-1479>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "TFCat (Time-Frequency Catalogue): JSON Implementation and Python library. Supplementary material. " ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.3847/1538-4357/ac34ed> dcterms:references <https://doi.org/10.25935/3era-cw50> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/1538-4357/ac610a> dcterms:references <https://doi.org/10.25935/9txj-f095> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/1538-4365/acdd79> dcterms:references <https://doi.org/10.25935/9txj-f095> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/2041-8213/ad4be7> dcterms:references <https://doi.org/10.25935/hegh-1r24> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.3847/psj/ad0cbc> dcterms:references <https://doi.org/10.25935/wz47-tm17> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.5194/egusphere-egu22-2270> dcterms:references <https://doi.org/10.25935/8zff-nx36> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.5194/egusphere-egu22-8637> dcterms:references <https://doi.org/10.25935/e556-gm25> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.5281/zenodo.831504> dcterms:references <https://doi.org/10.25935/2eap-w742> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.60692/1kvzq-9dm16> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.60692/7j6wv-f5x32> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.60692/g2ea7-y7n62> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.60692/x88gk-zf310> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0001-8809-4563> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Prangé, Renée" .
+
+<https://orcid.org/0000-0002-8693-9398> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Boudouma, Adam" .
+
+<10.1029/2022gl099237> owl:sameAs <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/1004.2447> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.1004.2447> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/1501.01139> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.1501.01139> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/1709.04386> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.1709.04386> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/1808.08055> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.1808.08055> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2102.07588> dcterms:references <https://doi.org/10.25935/8zff-nx36> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2102.07588> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2108.10161> dcterms:references <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2108.10161> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2110.12713> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2110.12713> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2203.10797> dcterms:references <https://doi.org/10.25935/e556-gm25> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2203.10797> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2307.04615> dcterms:references <https://doi.org/10.25935/9c80-w202> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2307.04615> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2309.03620> dcterms:references <https://doi.org/10.25935/04q0-t518> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2309.03620> .
+
+<https://doi.org/10.1016/j.icarus.2021.114661> biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.25935/r11g-6j63> .
+
+<https://doi.org/10.1029/2022ja030449> dcterms:references <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031901> dcterms:references <https://doi.org/10.25935/6jg4-mk86> ;
+    biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/6jg4-mk86> .
+
+<https://doi.org/10.24400/802406/mbdb-0ep4> dcterms:references <https://doi.org/10.25935/h5np-2m47>,
+        <https://doi.org/10.25935/hegh-1r24> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/4fm1-xh69> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Tao, Tao" ],
+        [ a foaf:Person ;
+            foaf:name "Lu, Peng" ],
+        [ a foaf:Person ;
+            foaf:name "Feng, Xuedong" ],
+        <https://orcid.org/0000-0001-6984-5640>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8277-9561>,
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-7120-003X>,
+        <https://orcid.org/0000-0002-7421-6555>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <https://doi.org/10.1002/esp.4739> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Saturn electron model derived from \"Raytracing analysis for the propagation of Saturn narrowband emission within the Saturnian magnetosphere\"" ;
+    dcite:Cites <https://doi.org/https://doi.org/10.1002/esp.4739>,
+        <https://doi.org/https://doi.org/10.1029/2006gl027090>,
+        <https://doi.org/https://doi.org/10.1029/2018gl078020>,
+        <https://doi.org/https://doi.org/10.1029/2019ja027545> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/6d16-bm97> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos Northern and Southern SKR Phase Systems" ;
+    dcite:IsDescribedBy <https://doi.org/10.1553/pre7s39> ;
+    dcite:IsPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/9txj-f095> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renié, Christian" ],
+        <https://orcid.org/0000-0002-0156-8162> ;
+    dcterms:isReferencedBy <https://doi.org/10.3847/1538-4357/ac610a>,
+        <https://doi.org/10.3847/1538-4365/acdd79> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "BASS2000, database of Solar ground-based observations" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/dz99-s514> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8809-4563>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2023ja03128> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Rotational Modulation of the High Frequency Limit of Saturn Kilometric Radiation. Supplementary material" ;
+    dcite:IsSupplementTo <https://doi.org/10.1029/2023ja03128> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/t033-qs72> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Observations of the First Harmonic of Saturn Kilometric Radiation during Cassini's Grand Finale" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/txka-y235> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-4475-0930> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2020ja028138> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES Jovian Radio Emission Simulations Dataset v21" ;
+    dcite:Cites <https://doi.org/10.1029/2020ja028138>,
+        <https://doi.org/10.1029/2021je007055>,
+        <https://doi.org/10.1029/2023ja031363>,
+        <https://doi.org/10.1029/93ja02908>,
+        <https://doi.org/10.1029/97ja03689>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/y0f3-9n63> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/wz47-tm17> a dcmitype:Collection,
+        schema:Collection ;
+    dcterms:creator <https://orcid.org/0000-0002-4016-8241>,
+        <https://orcid.org/0000-0002-6328-0041>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://doi.org/10.3847/psj/ad0cbc> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "APIS/Cassini/UVIS data collection" ;
+    dcite:IsDescribedBy <https://ui.adsabs.harvard.edu/abs/2019agufmsm33f3271m/abstract> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.48550/arxiv.1004.2447> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/1004.2447> .
+
+<https://doi.org/10.48550/arxiv.1501.01139> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/1501.01139> .
+
+<https://doi.org/10.48550/arxiv.1709.04386> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/1709.04386> .
+
+<https://doi.org/10.48550/arxiv.1808.08055> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/1808.08055> .
+
+<https://doi.org/10.48550/arxiv.2108.10161> dcterms:references <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2108.10161> .
+
+<https://doi.org/10.48550/arxiv.2110.12713> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2110.12713> .
+
+<https://doi.org/10.48550/arxiv.2203.10797> dcterms:references <https://doi.org/10.25935/e556-gm25> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2203.10797> .
+
+<https://doi.org/10.48550/arxiv.2307.04615> dcterms:references <https://doi.org/10.25935/9c80-w202> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2307.04615> .
+
+<https://doi.org/10.48550/arxiv.2309.03620> dcterms:references <https://doi.org/10.25935/04q0-t518> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2309.03620> .
+
+<https://orcid.org/0000-0001-6172-5062> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Maksimovic, Milan" .
+
+<https://orcid.org/0000-0002-1139-5920> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fogg, Alexandra Ruth" .
+
+<https://orcid.org/0000-0002-9630-6463> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Strugarek, Antoine" .
+
+<https://orcid.org/0000-0003-0695-6487> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Chebly, Judy J." .
+
+<https://orcid.org/0000-0003-3029-7880> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "RENAUD, Patrice" .
+
+<https://orcid.org/0000-0003-4475-0930> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aicardi, Stéphane" .
+
+<https://orcid.org/0000-0003-4688-6575> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "DEBISSCHOP, Laura",
+        "Debisschop, Laura" .
+
+<https://doi.org/10.1007/978-1-4020-2774-1_6> dcterms:references <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1007/s11214-004-1432-2> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1016/j.ascom.2014.07.007> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1016/j.ascom.2014.12.007> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1016/j.pss.2012.08.004> dcterms:references <https://doi.org/10.25935/yawf-af18> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1016/j.pss.2017.07.007> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2004ja010959> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2009ja014262> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2011ja017333> dcterms:references <https://doi.org/10.25935/4tak-5225> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2020ja028138> dcterms:references <https://doi.org/10.25935/txka-y235> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023gl106652> dcterms:references <https://doi.org/10.25935/prex-yytu> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja03128> dcterms:references <https://doi.org/10.25935/dz99-s514> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031287> dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2023ja031363> dcterms:references <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1051/0004-6361/202244246> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1093/rasti/rzac005> dcterms:references <https://doi.org/10.25935/kpge-zb59> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1109/tap.2019.2929322> dcterms:references <https://doi.org/10.25935/prex-4zim> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1142/s2251171712500043> dcterms:references <https://doi.org/10.25935/prex-mz59> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1553/pre8s45> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17189/1519614> dcterms:references <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17189/1519708> dcterms:references <https://doi.org/10.25935/6jg4-mk86> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17487/rfc2119> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17487/rfc6838> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17487/rfc7159> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.17487/rfc7493> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/6ghg-sk80> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-6376-1144>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/zzv2-pe64> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "SRN NDA Routine Sun EDR CDF Dataset Specification" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/f86c-as08> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-1139-5920>,
+        <https://orcid.org/0000-0003-0635-7361> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2021ja029425> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Auroral Kilometric Radiation Integrated Power between 1995 and 2004" ;
+    dcite:Cites <https://doi.org/https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/https://doi.org/10.1029/2021ja030209>,
+        <https://doi.org/https://doi.org/10.1029/2022ja030449> ;
+    dcite:IsDerivedFrom <https://doi.org/https://doi.org/10.25935/wxv0-vr90> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-4zim> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Shevchenko, V." ],
+        [ a foaf:Person ;
+            foaf:name "Khristenko, A." ],
+        <https://orcid.org/0000-0000-0000-000>,
+        <https://orcid.org/0000-0001-9977-824X>,
+        <https://orcid.org/0000-0002-5112-7744>,
+        <https://orcid.org/0000-0002-6978-5956>,
+        <https://orcid.org/0000-0002-8275-9963>,
+        <https://orcid.org/0000-0002-8396-1434>,
+        <https://orcid.org/0000-0003-0934-0952>,
+        <https://orcid.org/0000-0003-1949-9625>,
+        <https://orcid.org/0000-0003-4420-047X>,
+        <https://orcid.org/0000-0003-4781-7061> ;
+    dcterms:isReferencedBy <https://doi.org/10.1109/tap.2019.2929322> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Usage of the Solar Energy for the Solar Radio Observations with Mobile Antenna Array" ;
+    dcite:Cites <https://doi.org/10.1007/s11207-005-8272-4>,
+        <https://doi.org/10.1007/s11207-015-0799-4>,
+        <https://doi.org/10.1007/s11207-020-01741-w>,
+        <https://doi.org/10.1007/s11207-020-01754-5>,
+        <https://doi.org/10.1051/0004-6361/201732298>,
+        <https://doi.org/10.1088/1674-4527/17/9/97>,
+        <https://doi.org/10.1088/1674-4527/21/8/187>,
+        <https://doi.org/10.1109/apemc.2013.7360669>,
+        <https://doi.org/10.1109/tap.2019.2927841>,
+        <https://doi.org/10.1109/tap.2019.2929322>,
+        <https://doi.org/10.15407/rpra26.01.074>,
+        <https://doi.org/10.3390/electronics14010031>,
+        <https://doi.org/10.3847/2041-8213/ab9abc>,
+        <https://doi.org/10.48550/arxiv.1210.4972> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-6lgd> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1322-7576>,
+        <https://orcid.org/0000-0002-2814-4036>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2003ja010260> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title """Cassini Direction-Finding
+and an application to
+Saturn Drifting Bursts""" ;
+    dcite:Cites <https://doi.org/10.1007/s10712-018-9496-9>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2000rs002523>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2008ja013830>,
+        <https://doi.org/10.1029/2010ja016195>,
+        <https://doi.org/10.1029/2025ja034007>,
+        <https://doi.org/10.1051/0004-6361:20010516>,
+        <https://doi.org/10.1086/157120>,
+        <https://doi.org/10.1103/physrevlett.99.015003>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://doi.org/10.5194/angeo-40-485-2022> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-mp08> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator <https://orcid.org/0000-0002-5471-6202> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2025ja034328> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Jupiter Radio Emissions from Juno and Support Observations" ;
+    dcite:Cites <https://doi.org/10.1002/2016gl072454>,
+        <https://doi.org/10.1002/2017gl072850>,
+        <https://doi.org/10.1002/2017gl072889>,
+        <https://doi.org/10.1002/2017gl072923>,
+        <https://doi.org/10.1002/2017gl073036>,
+        <https://doi.org/10.1002/2017gl073180>,
+        <https://doi.org/10.1007/s11214-013-0025-3>,
+        <https://doi.org/10.1007/s11214-013-9990-9>,
+        <https://doi.org/10.1007/s11214-014-0040-z>,
+        <https://doi.org/10.1007/s11214-014-0094-y>,
+        <https://doi.org/10.1007/s11214-017-0334-z>,
+        <https://doi.org/10.1007/s11214-017-0396-y>,
+        <https://doi.org/10.1007/s11214-017-0429-6>,
+        <https://doi.org/10.1016/0032-0633(94)90052-3>,
+        <https://doi.org/10.1029/2008gl033656>,
+        <https://doi.org/10.1029/2018gl078973>,
+        <https://doi.org/10.1029/2018gl081227>,
+        <https://doi.org/10.1029/2019gl082951>,
+        <https://doi.org/10.1029/2019gl084799>,
+        <https://doi.org/10.1029/2020av00027510.1002/essoar.10502511.2>,
+        <https://doi.org/10.1029/2020gl088432>,
+        <https://doi.org/10.1029/2020gl089267>,
+        <https://doi.org/10.1029/2020gl09002110.1002/essoar.10503834.1>,
+        <https://doi.org/10.1029/2021ja02943510.1002/essoar.10506795.1>,
+        <https://doi.org/10.1029/2021ja029894>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.1029/2022ja030334>,
+        <https://doi.org/10.1029/2022ja030418>,
+        <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023gl103456>,
+        <https://doi.org/10.1029/2023ja031985>,
+        <https://doi.org/10.1029/2023ja032280>,
+        <https://doi.org/10.1029/2024gl114447>,
+        <https://doi.org/10.1029/2024ja032422>,
+        <https://doi.org/10.1029/2024ja032826>,
+        <https://doi.org/10.1029/2024ja033241>,
+        <https://doi.org/10.1029/2025ja034328>,
+        <https://doi.org/10.1029/93je00536>,
+        <https://doi.org/10.1029/97ja03726>,
+        <https://doi.org/10.1029/ja080i019p02751>,
+        <https://doi.org/10.1029/jz060i002p00213>,
+        <https://doi.org/10.1038/302385a0>,
+        <https://doi.org/10.1038/328391a0>,
+        <https://doi.org/10.1038/s41467-023-41617-8>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1086/157120>,
+        <https://doi.org/10.25546/103097>,
+        <https://doi.org/10.3847/1538-4357/ad6307> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-mz59> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Ono, T." ],
+        [ a foaf:Person ;
+            foaf:name "Imai, K." ],
+        <https://orcid.org/0000-0002-2814-4036> ;
+    dcterms:isReferencedBy <https://doi.org/10.1142/s2251171712500043> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Compact Low-Frequency Radio Observatory LWA-Niyodo in Japan" ;
+    dcite:Cites <https://doi.org/10.1007/s11214-007-9298-8>,
+        <https://doi.org/10.1029/jz060i002p00213>,
+        <https://doi.org/10.1038/157047b0>,
+        <https://doi.org/10.1051/0004-6361/201834510>,
+        <https://doi.org/10.1086/668121>,
+        <https://doi.org/10.1088/1538-3873/acc68e>,
+        <https://doi.org/10.1093/mnras/stx1136>,
+        <https://doi.org/10.1109/icatt.2015.7136773>,
+        <https://doi.org/10.1142/s2251171712500043>,
+        <https://doi.org/10.57350/jesa.215> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-tr41> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator <https://orcid.org/0000-0001-7478-6462>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-0696-4380>,
+        <https://orcid.org/0000-0003-1314-9632> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2025ja034328> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Detection of Jovian kilometric and hectometric auroral radio harmonics with Juno/Waves in situ measurements" ;
+    dcite:Cites <https://doi.org/10.1002/2017gl072889>,
+        <https://doi.org/10.1002/2017gl072923>,
+        <https://doi.org/10.1007/s00159-006-0001-y>,
+        <https://doi.org/10.1007/s11214-017-0334-z>,
+        <https://doi.org/10.1007/s11214-017-0396-y>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1029/1998gl900193>,
+        <https://doi.org/10.1029/2010gl043415>,
+        <https://doi.org/10.1029/2010gl044940>,
+        <https://doi.org/10.1029/2018gl078973>,
+        <https://doi.org/10.1029/2019ja027699>,
+        <https://doi.org/10.1029/2020gl090021>,
+        <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.1029/2022ja030334>,
+        <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.1029/2023ja031985>,
+        <https://doi.org/10.1029/2024gl114447>,
+        <https://doi.org/10.1029/2024ja032422>,
+        <https://doi.org/10.1029/2024ja033241>,
+        <https://doi.org/10.1029/2025ja034328>,
+        <https://doi.org/10.1029/91gl02938>,
+        <https://doi.org/10.1029/92ja02309>,
+        <https://doi.org/10.1029/95gl00702>,
+        <https://doi.org/10.1029/98je01323>,
+        <https://doi.org/10.1029/gl009i009p01120>,
+        <https://doi.org/10.1029/ja087ia07p05140>,
+        <https://doi.org/10.1029/ja088ia08p06189>,
+        <https://doi.org/10.1029/ja090ia10p09663>,
+        <https://doi.org/10.1029/ja091ia12p13732>,
+        <https://doi.org/10.1029/ja095ia12p21273>,
+        <https://doi.org/10.1029/rs019i002p00543>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/202140427>,
+        <https://doi.org/10.1063/1.863148>,
+        <https://doi.org/10.1086/157120>,
+        <https://doi.org/10.1086/170582>,
+        <https://doi.org/10.1126/science.aat2027>,
+        <https://doi.org/10.17189/1519711>,
+        <https://doi.org/10.17189/1522461>,
+        <https://doi.org/10.17189/2775-4623>,
+        <https://doi.org/10.25546/103098>,
+        <https://doi.org/10.5281/zenodo.10869371>,
+        <https://doi.org/10.5281/zenodo.17694163> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-yytu> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Jost, D." ],
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1322-7576>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2023gl106652> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Partial polarization and propagation of Saturn kilometric radiation at low and very low frequencies" ;
+    dcite:Cites <https://doi.org/10.1002/jgra.50164>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1016/j.icarus.2021.114661>,
+        <https://doi.org/10.1017/9781108769914.>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2005gl022648>,
+        <https://doi.org/10.1029/2007ja012573>,
+        <https://doi.org/10.1029/2007ja012592>,
+        <https://doi.org/10.1029/2007ja012856>,
+        <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2007ja012970>,
+        <https://doi.org/10.1029/2008ja013464>,
+        <https://doi.org/10.1029/2009ja014176>,
+        <https://doi.org/10.1029/2009ja014847>,
+        <https://doi.org/10.1029/2010gl043415>,
+        <https://doi.org/10.1029/2010ja016195>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2022ja030416>,
+        <https://doi.org/10.1029/2023gl106652>,
+        <https://doi.org/10.1029/2025gl114876>,
+        <https://doi.org/10.1029/2025ja034007>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1086/157120>,
+        <https://doi.org/10.1086/498499>,
+        <https://doi.org/10.1098/rspa.1952.0207>,
+        <https://doi.org/10.1126/science.212.4491.239>,
+        <https://doi.org/10.1126/science.215.4532.582>,
+        <https://doi.org/10.1126/science.aat2027>,
+        <https://doi.org/10.1146/annurev.aa.04.090166.001333>,
+        <https://doi.org/10.1163/156939391x00257>,
+        <https://doi.org/10.25546/103099>,
+        <https://doi.org/10.5194/angeo-40-485-2022> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-zf77> a dcmitype:Text,
+        schema:Article ;
+    dcterms:creator <https://orcid.org/0000-0001-9977-824X>,
+        <https://orcid.org/0000-0002-2067-1982>,
+        <https://orcid.org/0000-0002-7255-9052>,
+        <https://orcid.org/0000-0002-9243-7597>,
+        <https://orcid.org/0000-0003-0934-0952>,
+        <https://orcid.org/0000-0003-1949-9625> ;
+    dcterms:isReferencedBy <https://doi.org/10.1038/s41467-023-41617-8> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Unusual spectral features in multi-scale spectra of Jovian decameter emission" ;
+    dcite:Cites <https://doi.org/10.1016/j.pss.2006.05.016>,
+        <https://doi.org/10.1017/cbo9780511564574.009>,
+        <https://doi.org/10.1029/ja081i019p03368>,
+        <https://doi.org/10.1038/2031008a0>,
+        <https://doi.org/10.1038/s41467-023-41617-8>,
+        <https://doi.org/10.1051/0004-6361/201423927>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.3389/fspas.2023.1091967> ;
+    dcite:IsPartOf <https://doi.org/10.25935/prex-4607> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/qs04-fv42> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4688-6575> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/qrmq-x194> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Nançay Decametric 35mm Film Observations Logs Collection V1.0" ;
+    dcite:Documents <https://doi.org/10.25935/qrmq-x194> ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array>,
+        <https://ivoa.net/rdf/facility/#nancay-decameter-interferometer> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/r11g-6j63> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Faraday Rotation patches identified in Saturn Kilometric Radiation (SKR) observations by Cassini/RPWS/HFR" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.5281/zenodo.831505> dcterms:references <https://doi.org/10.25935/2eap-w742> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d> dcterms:references <https://doi.org/10.25935/6068-8528> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0001-8164-5414> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Waters, James" .
+
+<https://orcid.org/0000-0001-9635-7407> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, Laurent" .
+
+<https://orcid.org/0000-0002-3064-1082> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Ye, Shengyi" .
+
+<https://doi.org/10.1007/bf00751331> dcterms:references <https://doi.org/10.25935/h5np-2m47> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1007/s12145-010-0049-0> dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1038/s41467-023-41617-8> dcterms:references <https://doi.org/10.25935/prex-zf77> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1051/0004-6361/202346913> dcterms:references <https://doi.org/10.25935/04q0-t518> ;
+    biblink:scheme "doi" ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.25935/04q0-t518> .
+
+<https://doi.org/10.25935/37fz-fk04> a dcmitype:Text,
+        schema:Report ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Gurnett, Donald A" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010261> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini/RPWS/HFR Electrical Antenna Calibration. Saturn Inbound Update" ;
+    dcite:Cites <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/4pks-d207> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-5052-3473>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0002-9630-6463>,
+        <https://orcid.org/0000-0003-0695-6487>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Predicting realistic radio emission from compact star-planet systems. Online Supplementary Material" ;
+    dcite:Cites <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100> ;
+    dcite:HasPart <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977> ;
+    dcite:IsCompiledBy <https://doi.org/10.5281/zenodo.17047296> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/pbpe-bf82> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Kenfack, Guy" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Jacquet, Fabien" ],
+        [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Nançay Decameter Array (NDA) Jupiter Juno-Nançay data collection." ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDocumentedBy <https://doi.org/10.1553/pre8s455> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/yawf-af18> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <http://hdl.handle.net/2066/103622>,
+        <http://hdl.handle.net/https://repository.ubn.ru.nl/handle/2066/103622>,
+        <https://doi.org/10.1016/j.pss.2012.08.004> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Solar System Low Frequency Radio Spectra" ;
+    dcite:IsSupplementTo <https://doi.org/10.1016/j.pss.2012.08.004> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.48550/arxiv.2102.07588> dcterms:references <https://doi.org/10.25935/8zff-nx36> ;
+    biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/h98j-ma66> ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.25935/8zff-nx36> ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2102.07588> .
+
+<https://orcid.org/0000-0001-5443-4128> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Servillat, Mathieu" .
+
+<https://orcid.org/0000-0001-5893-1797> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Boisson, Catherine" .
+
+<https://orcid.org/0000-0001-8692-0331> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Veillard, Hélène" .
+
+<https://orcid.org/0000-0001-9629-2922> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Le Sidaner, Pierre" .
+
+<https://orcid.org/0000-0002-4118-3574> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Stoll, Véronique" .
+
+<https://orcid.org/0000-0003-4810-6958> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Taubenschuss, U.",
+        "Taubenschuss, Ulrich" .
+
+<https://pubmed.ncbi.nlm.nih.gov/36249464/> dcterms:references <https://doi.org/10.25935/8may-4320> ;
+    biblink:scheme "pmid" ;
+    owl:sameAs <10.1029/2022gl099237> .
+
+<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> dcterms:references <https://doi.org/10.25935/8may-4320> ;
+    biblink:scheme "pmc" ;
+    owl:sameAs <10.1029/2022gl099237> .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/2011.12139> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.2011.12139> .
+
+<https://doi.org/10.1002/2016ja023779> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1016/j.pss.2021.105344> dcterms:references <https://doi.org/10.25935/8zff-nx36> ;
+    biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/h98j-ma66> ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.25935/8zff-nx36> .
+
+<https://doi.org/10.1029/2021ja030160> dcterms:references <https://doi.org/10.25935/e556-gm25> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2022gl099237> dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/8may-4320>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2022ja030776> dcterms:references <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/t033-qs72> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2025ja034328> dcterms:references <https://doi.org/10.25935/prex-mp08>,
+        <https://doi.org/10.25935/prex-tr41> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/96rs01972> dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/1zbg-ek27> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4475-0930> ;
+    dcterms:isReferencedBy <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Collection of Jovian Radio Emission Probability and Occurrence Maps" ;
+    dcite:IsDerivedFrom <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1007/978-3-319-55333-7_22>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://ui.adsabs.harvard.edu/abs/1993a&as...98..529l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/2f8g-c505> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-6328-0041>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/h98j-ma66> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini RPWS Jupiter Encounter Calibrated Dataset" ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2021ja029780> ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/h98j-ma66> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/4tak-5225> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6172-5062>,
+        <https://orcid.org/0000-0001-6185-3945>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-1948-5426>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2011ja017333> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "STEREO/Waves/LFR-HFR L3 DF Dataset" ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2011ja017333> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/ce9q-n094> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0002-9630-6463>,
+        <https://orcid.org/0000-0003-0695-6487> ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES HD 189733 Radio Emission Simulations Dataset" ;
+    dcite:Cites <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100> ;
+    dcite:IsCompiledBy <https://doi.org/10.5281/zenodo.17047296> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/d1h2-z977> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0002-9630-6463>,
+        <https://orcid.org/0000-0003-0695-6487> ;
+    dcterms:isReferencedBy <https://doi.org/10.1093/mnras/stad2100> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES HD 179949 Radio Emission Simulations Dataset" ;
+    dcite:Cites <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100> ;
+    dcite:IsCompiledBy <https://doi.org/10.5281/zenodo.17047296> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/e556-gm25> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-6978-5956>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-0432-403X>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3362-7996> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2203.10797>,
+        <https://doi.org/10.1029/2021ja030160>,
+        <https://doi.org/10.48550/arxiv.2203.10797>,
+        <https://doi.org/10.5194/egusphere-egu22-8637> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Determining the beaming of Io decametric emissions, a remote diagnostic to probe the Io-Jupiter interaction. Supplementary material: NenuFAR Data" ;
+    dcite:IsSupplementTo <https://doi.org/10.1029/2021ja030160> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/h5np-2m47> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6172-5062>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.1007/bf00751331>,
+        <https://doi.org/10.24400/802406/mbdb-0ep4> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Wind/Waves/RAD1 LESIA L3 DF Dataset" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1007/bf00751331>,
+        <https://ui.adsabs.harvard.edu/abs/1980ssi.....5..161m> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/hegh-1r24> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Hoang, Sang" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.24400/802406/mbdb-0ep4>,
+        <https://doi.org/10.3847/2041-8213/ad4be7> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Wind/Waves/RAD1 LESIA L3 DF Dataset" ;
+    dcite:IsDerivedFrom <https://doi.org/https://doi.org/10.3847/2041-8213/ad4be7> ;
+    dcite:IsDocumentedBy <https://doi.org/10.1007/bf00751331>,
+        <https://ui.adsabs.harvard.edu/abs/1980ssi.....5..161m> ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/h5np-2m47> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.3389/fspas.2022.800279> dcterms:references <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0002-0431-2381> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Fischer, G.",
+        "Fischer, Georg" .
+
+<https://orcid.org/0000-0002-1326-8829> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Wu, S.",
+        "Wwwu, Siyuan" .
+
+<https://orcid.org/0000-0002-2757-101X> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Issautier, Karine" .
+
+<https://orcid.org/0000-0002-9099-8366> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Erard, Stéphane" .
+
+<https://arxiv.org/abs/http://arxiv.org/abs/1709.03821> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "arXiv" ;
+    owl:sameAs <https://doi.org/10.48550/arxiv.1709.03821> .
+
+<https://doi.org/10.1029/2007ja012900> dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/xs9j-nd90> .
+
+<https://doi.org/10.1029/2021ja029435> dcterms:references <https://doi.org/10.25935/fwtq-v202> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2022ja031155> dcterms:references <https://doi.org/10.25935/6jg4-mk86>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/pbpe-bf82> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1051/0004-6361/201833586> dcterms:references <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/04q0-t518> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "McKee, J. W." ],
+        <https://orcid.org/0000-0001-5848-0180>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-1775-9692>,
+        <https://orcid.org/0000-0002-2202-1967>,
+        <https://orcid.org/0000-0002-3649-276X>,
+        <https://orcid.org/0000-0002-4779-6232>,
+        <https://orcid.org/0000-0002-6449-106X>,
+        <https://orcid.org/0000-0002-6658-2811>,
+        <https://orcid.org/0000-0002-9049-8716>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3362-7996>,
+        <https://orcid.org/0000-0003-3790-8066> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2309.03620>,
+        <https://doi.org/10.1051/0004-6361/202346913>,
+        <https://doi.org/10.48550/arxiv.2309.03620> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Constraining the magnetic field of the millisecond pulsar PSR J0030+0451 from joint radio, thermal X-ray and γ-ray emission. Supplementary material: List of NenuFAR Observations" ;
+    dcite:IsSupplementTo <https://doi.org/10.1051/0004-6361/202346913> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/8may-4320> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6737-251X>,
+        <https://orcid.org/0000-0001-6826-2486>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-2542-9001>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-3780-4953>,
+        <https://orcid.org/0000-0003-4267-0486>,
+        <https://orcid.org/0000-0003-4810-6958> ;
+    dcterms:isReferencedBy <http://hdl.handle.net/11104/0333602>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.3389/fspas.2022.1049677>,
+        <https://pubmed.ncbi.nlm.nih.gov/36249464/>,
+        <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9541930/> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Saturn Anomalous Myriametric Radiation, A New Type of Saturn Radio Emission Revealed by Cassini. Supplementary material: Catalogue of events." ;
+    dcite:IsSupplementTo <https://doi.org/10.1029/2022gl099237> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/nhb2-wy29> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Catalogue of Jupiter radio emissions identified in the Juno/Waves observations" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/prex-4607> a dcmitype:Collection,
+        schema:Book ;
+    dcterms:creator <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-5513-4394>,
+        <https://orcid.org/0000-0002-8416-1375>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://ror.org/035xkbk20> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Planetary, Solar and Heliospheric Radio Emissions X" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/zzv2-pe64> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Le Gall, Alexandre" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-6376-1144>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/6ghg-sk80> ;
+    dcterms:title "Nançay Decameter Array (NDA) Routine Sun Observation Data Collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDocumentedBy <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/6ghg-sk80> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.48550/arxiv.1709.03821> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821> .
+
+<https://orcid.org/0000-0002-0385-5755> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Duchene, Alexia" .
+
+<https://orcid.org/0000-0003-0635-7361> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Jackman, Caitriona" .
+
+<https://doi.org/10.1029/2021gl096990> dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "doi" ;
+    ivoarel:Cites <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    ivoarel:IsSupplementedBy <https://doi.org/10.25935/zmmz-ca38> .
+
+<https://doi.org/10.1029/2021ja029425> dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/f86c-as08> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/95rs02479> dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/fwtq-v202> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8693-9398>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2021ja029435>,
+        <https://doi.org/10.25935/6jg4-mk86> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Juno/Waves Estimated Flux Density Dataset" ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1520498> ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2021ja029435> ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/6jg4-mk86> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.3847/1538-4357/ac0af1> dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0002-0156-8162> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aboudarham, Jean" .
+
+<https://orcid.org/0000-0002-5471-6202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Kurth, W. S.",
+        "Kurth, William" .
+
+<https://doi.org/10.1051/0004-6361/201630025> dcterms:references <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/1fqm-fs07> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4688-6575> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/ras0-er93>,
+        <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1978 to December 1990" ;
+    dcite:HasPart <https://doi.org/10.25935/403b-va51>,
+        <https://doi.org/10.25935/cmqb-jj10>,
+        <https://doi.org/10.25935/gh59-py87>,
+        <https://doi.org/10.25935/gxzf-zt33>,
+        <https://doi.org/10.25935/ras0-er93> ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/403b-va51> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Leblanc, Yolande" ],
+        [ a foaf:Person ;
+            foaf:name "Gerbault, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1982 to December 1984" ;
+    dcite:IsSupplementTo <https://ui.adsabs.harvard.edu/abs/1989a&as...77..425l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/7t8g-d241> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Kenfack, Guy" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Barth, Séverin" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3029-7880> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/aee1-vq70> ;
+    dcterms:title "ORN NDA NewRoutine Jupiter EDR FITS data collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDescribedBy <https://doi.org/10.1553/pre8s455> ;
+    dcite:IsDocumentedBy <https://doi.org/10.25935/aee1-vq70> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/7zcg-8e29> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Kenfack, Guy" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Barth, Séverin" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3029-7880> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/aee1-vq70> ;
+    dcterms:title "ORN NDA NewRoutine Jupiter EDR FITS data collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDescribedBy <https://doi.org/10.1553/pre8s455> ;
+    dcite:IsDocumentedBy <https://doi.org/10.25935/2eap-w742> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/9c80-w202> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0002-9630-6463>,
+        <https://orcid.org/0000-0003-0695-6487> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2307.04615>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100>,
+        <https://doi.org/10.48550/arxiv.2307.04615> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES Tau Bootis Radio Emission Simulations Dataset" ;
+    dcite:Cites <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/mnras/stad2100> ;
+    dcite:IsCompiledBy <https://doi.org/10.5281/zenodo.17047296> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/b9nf-9558> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Schippers, Patricia" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-9621-0365> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/1sxh-aq56> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos QTN Data Collection V1.0" ;
+    dcite:IsDescribedBy <https://doi.org/10.1002/2013ja019199> ;
+    dcite:IsPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/cmqb-jj10> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Gerbault, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Leblanc, Yolande" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1988 to December 1990" ;
+    dcite:IsSupplementTo <https://ui.adsabs.harvard.edu/abs/1993a&as...98..529l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/gh59-py87> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Boudjada, Mohammed" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Leblanc, Yolande" ],
+        [ a foaf:Person ;
+            foaf:name "Gerbault, Alain" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1985 to December 1987" ;
+    dcite:IsSupplementTo <https://ui.adsabs.harvard.edu/abs/1990a&as...86..191l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/gxzf-zt33> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "de La Noë, Jérôme" ],
+        [ a foaf:Person ;
+            foaf:name "Leblanc, Yolande" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Gerbault, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Genova, Françoise" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    dcterms:title "A catalogue of Jovian decametric radio observations from January 1978 to December 1979" ;
+    dcite:IsSupplementTo <https://ui.adsabs.harvard.edu/abs/1981a&as...46..135l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/qrmq-x194> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4688-6575> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/qs04-fv42> ;
+    dcterms:title "Nançay Decametric 35mm Film Observations Digitized Collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array>,
+        <https://ivoa.net/rdf/facility/#nancay-decameter-interferometer> ;
+    dcite:IsDescribedBy <https://arxiv.org/abs/2003.12479>,
+        <https://doi.org/10.1553/pre8s455> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/ras0-er93> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Genova, Françoise" ],
+        [ a foaf:Person ;
+            foaf:name "Rubio, M." ],
+        [ a foaf:Person ;
+            foaf:name "Leblanc, Yolande" ],
+        [ a foaf:Person ;
+            foaf:name "Gerbault, Alain" ] ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1fqm-fs07> ;
+    dcterms:title "A catalogue of Jovian radio observations from January 1980 to December 1981" ;
+    dcite:IsSupplementTo <https://ui.adsabs.harvard.edu/abs/1983a&as...54..135l> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.1016/0019-1035(80)90185-2> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/2003ja010261> dcterms:references <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1029/gm119p0321> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1051/0004-6361/201424653> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1051/0004-6361:20010923> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.1093/mnras/stad2100> dcterms:references <https://doi.org/10.25935/4pks-d207>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/ce9q-n094>,
+        <https://doi.org/10.25935/d1h2-z977> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/2eap-w742> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.5281/zenodo.831504>,
+        <https://doi.org/10.5281/zenodo.831505> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "SRN NDA Routine Jupiter EDR CDF Dataset Specification" ;
+    dcite:IsPreviousVersionOf <https://doi.org/10.5281/zenodo.831505> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/kpge-zb59> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-9552-8822> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1093/rasti/rzac005>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ExPRES Jovian Radio Emission Simulations Dataset" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1051/0004-6361/201935161> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/temb-ys31> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Kenfack, Guy" ],
+        [ a foaf:Person ;
+            foaf:name "Barth, Séverin" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3029-7880> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/8adk-k034> ;
+    dcterms:title "ORN NDA MEFISTO Sun EDR FITS data collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDescribedBy <https://doi.org/10.1553/pre8s455>,
+        <https://www.ursi-france.org/fileadmin/journees_scient/docs_journees_2013/data/articles/000057.pdf> ;
+    dcite:IsDocumentedBy <https://doi.org/10.25935/8adk-k034> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/x1yw-1w68> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Kenfack, Guy" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        [ a foaf:Person ;
+            foaf:name "Barth, Séverin" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9635-7407>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0003-1672-9878>,
+        <https://orcid.org/0000-0003-3029-7880> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/4khb-mn37> ;
+    dcterms:title "ORN NDA NewRoutine Sun EDR FITS data collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDescribedBy <https://doi.org/10.1553/pre8s455> ;
+    dcite:IsDocumentedBy <https://doi.org/10.25935/4khb-mn37> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0002-4706-5202> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Viou, Cedric" .
+
+<https://doi.org/10.1007/s11214-004-1434-0> dcterms:references <https://doi.org/10.25935/37fz-fk04>,
+        <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/dv2f-x016> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Denis, Laurent" ],
+        [ a foaf:Person ;
+            foaf:name "Lecacheux, Alain" ],
+        [ a foaf:Person ;
+            foaf:name "Le Gall, Alexandre" ],
+        [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        [ a foaf:Person ;
+            foaf:name "Coffre, Andrée" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/2eap-w742>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    dcterms:title "Nançay Decameter Array (NDA) Routine Jupiter Observation Data Collection" ;
+    dcite:IsCollectedBy <https://ivoa.net/rdf/facility/#nancay-decameter-array> ;
+    dcite:IsDocumentedBy <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/2eap-w742> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/mpf0-v756> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN NDA NewRoutine Jupiter EDR FITS Dataset Specification, version 1.1" ;
+    dcite:Cites <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.48550/arxiv.2011.12139> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/mpf0-v756> ;
+    biblink:scheme "doi" ;
+    owl:sameAs <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139> .
+
+<https://doi.org/10.1029/2003ja010260> dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/prex-6lgd> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/8zff-nx36> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6921-868X>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-9045-6030>,
+        <https://orcid.org/0000-0002-9552-8822> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2102.07588>,
+        <https://doi.org/10.1016/j.pss.2021.105344>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.48550/arxiv.2102.07588>,
+        <https://doi.org/10.5194/egusphere-egu22-2270> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Jovian Auroral Radio Source Occultation Modeling and Application to the JUICE Science Mission Planning. Supplementary Material: Galileo Flybys" ;
+    dcite:Cites <https://doi.org/10.1051/0004-6361/201935161> ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1519681>,
+        <https://doi.org/10.5281/zenodo.4292002> ;
+    dcite:IsSupplementTo <https://doi.org/10.1016/j.pss.2021.105344> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.3389/fspas.2022.1049677> dcterms:references <https://doi.org/10.25935/1fqm-fs07>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/8may-4320>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/nhb2-wy29>,
+        <https://doi.org/10.25935/qwpa-7t05>,
+        <https://doi.org/10.25935/r11g-6j63>,
+        <https://doi.org/10.25935/t033-qs72>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0003-4217-7333> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Bonnin, Xavier" .
+
+<https://doi.org/10.25935/3pve-gc54> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Vogl, Dieter" ],
+        [ a foaf:Person ;
+            foaf:name "Boisnard, Gaëlle" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos Data Collection Description (Version 1.9)" ;
+    dcite:Documents <https://doi.org/10.25935/1sxh-aq56> ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/j7br-f293> ;
+    dcite:References <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/9zab-fp47> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.1029/2023ja031287>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.3389/fspas.2022.800279> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos N3e Data Collection" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1029/2004rs003070> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/ayzp-1833> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-1139-5920>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/wxv0-vr90> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/hfjx-xx26> ;
+    dcterms:title "Bursts of Auroral Kilometric Radiation individually selected from Wind/WAVES data (1999-2004)" ;
+    dcite:IsNewVersionOf <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62> ;
+    dcite:IsSourceOf <https://doi.org/10.25935/wxv0-vr90> ;
+    dcite:References <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2021ja030209> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "Crossref",
+        "DataCite" .
+
+<https://doi.org/10.25935/f8ns-0911> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja030776>,
+        <https://doi.org/10.25935/zmmz-ca38> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos N3b Data Collection" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/m643-rz62> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-1139-5920>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/hfjx-xx26> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/wxv0-vr90> ;
+    dcterms:title "Bursts of Auroral Kilometric Radiation individually selected from Wind/WAVES data (1995-1999)" ;
+    dcite:Cites <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.25935/6068-8528> ;
+    dcite:Continues <https://doi.org/10.25935/hfjx-xx26> ;
+    dcite:IsDerivedFrom <https://doi.org/10.25935/wxv0-vr90> ;
+    dcite:IsPreviousVersionOf <https://doi.org/10.25935/ayzp-1833> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/wxv0-vr90> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7130-232X>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja030449>,
+        <https://doi.org/10.1029/2025av001743>,
+        <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/ayzp-1833> ;
+    dcterms:title "Wind/Waves flux density calibrated for Auroral Kilometric Radiation" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.1029/2004rs003070> dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/4khb-mn37> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN NDA NewRoutine Sun EDR FITS Dataset Specification, version 1.1" ;
+    dcite:Cites <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/8adk-k034> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN NDA MEFISTO Sun EDR FITS Dataset Specification, version 1.0" ;
+    dcite:Cites <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.2011.12139>,
+        <https://www.ursi-france.org/fileadmin/journees_scient/docs_journees_2013/data/articles/000057.pdf> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/h98j-ma66> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2003ja010260> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/2f8g-c505> ;
+    dcterms:title "Cassini RPWS Jupiter Encounter Calibrated Dataset" ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2003ja010260> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/aee1-vq70> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Renaud, Patrice" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0385-5755>,
+        <https://orcid.org/0000-0002-4698-9542>,
+        <https://orcid.org/0000-0002-4706-5202>,
+        <https://orcid.org/0000-0002-8428-1369> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2011.12139>,
+        <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "ORN NDA NewRoutine Transiting Radiosources EDR FITS Dataset Specification, version 1.1" ;
+    dcite:Cites <https://doi.org/10.1016/0019-1035(80)90185-2>,
+        <https://doi.org/10.1029/gm119p0321>,
+        <https://doi.org/10.1051/0004-6361/201424653>,
+        <https://doi.org/10.1051/0004-6361:20010923>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.48550/arxiv.2011.12139> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/zkxb-6c84> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2007ja012900>,
+        <https://doi.org/10.1029/2023ja031926>,
+        <https://doi.org/10.25935/dzrb-p221>,
+        <https://doi.org/10.3389/fspas.2022.800279> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/dzrb-p221> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos SKR Dataset" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1029/2007ja012900> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.1051/0004-6361/201935161> dcterms:references <https://doi.org/10.25935/8zff-nx36>,
+        <https://doi.org/10.25935/9c80-w202>,
+        <https://doi.org/10.25935/kpge-zb59>,
+        <https://doi.org/10.25935/tv9m-hx48> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/6jg4-mk86> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja031155>,
+        <https://doi.org/10.1029/2023ja031901>,
+        <https://doi.org/10.17189/1519708> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/fwtq-v202> ;
+    dcterms:title "Juno/Waves Calibrated flux density Collection" ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1519708> ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2021ja029435> ;
+    dcite:IsObsoletedBy <https://doi.org/10.25935/fwtq-v202> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/hfjx-xx26> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8164-5414>,
+        <https://orcid.org/0000-0002-1139-5920>,
+        <https://orcid.org/0000-0002-2757-101X>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0002-9552-8822>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-4217-7333> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2022ja030449>,
+        <https://doi.org/10.25935/6068-8528>,
+        <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.3389/fspas.2022.1049677> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/ayzp-1833>,
+        <https://doi.org/10.25935/m643-rz62>,
+        <https://doi.org/10.25935/wxv0-vr90> ;
+    dcterms:title "Bursts of Auroral Kilometric Radiation individually selected from Wind/WAVES data (2000-2004)" ;
+    dcite:Cites <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.25935/6068-8528> ;
+    dcite:IsDerivedFrom <https://doi.org/10.25935/wxv0-vr90> ;
+    dcite:IsPreviousVersionOf <https://doi.org/10.25935/ayzp-1833> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/zmmz-ca38> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-6737-251X>,
+        <https://orcid.org/0000-0001-6984-5640>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-0431-2381>,
+        <https://orcid.org/0000-0002-1326-8829>,
+        <https://orcid.org/0000-0002-3064-1082>,
+        <https://orcid.org/0000-0002-5471-6202>,
+        <https://orcid.org/0000-0002-7381-4713> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/2108.10161>,
+        <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.13140/rg.2.2.34006.98880>,
+        <https://doi.org/10.3389/fspas.2022.1049677>,
+        <https://doi.org/10.3847/1538-4357/ac0af1>,
+        <https://doi.org/10.48550/arxiv.2108.10161> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    dcterms:title "Statistical Study of Spatial Distribution and Polarization for Saturn Narrowband Emissions. Supplementary material: Event catalogue" ;
+    dcite:IsDerivedFrom <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    dcite:IsSupplementTo <https://doi.org/10.3847/1538-4357/ac0af1> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/6068-8528> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-5559-684X>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-4209-1479>,
+        <https://orcid.org/0000-0002-4698-9542> ;
+    dcterms:isReferencedBy <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.3389/fspas.2022.1049677>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/hfjx-xx26>,
+        <https://doi.org/10.25935/m643-rz62> ;
+    dcterms:title "JSON Implementation of Time-Frequency Radio Catalogues: TFCat" ;
+    dcite:Cites <https://doi.org/10.17487/rfc2119>,
+        <https://doi.org/10.17487/rfc6838>,
+        <https://doi.org/10.17487/rfc7159>,
+        <https://doi.org/10.17487/rfc7493>,
+        <https://doi.org/10.5479/ads/bib/2014ivoa.spec.0523d>,
+        <https://ivoa.net/documents/ucd1+/> ;
+    dcite:IsCitedBy <https://doi.org/10.3389/fspas.2022.1049677> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/5jfx-dh49> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2021ja029425>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.1029/2023ja031287>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.3847/1538-4357/ac0af1> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos N3d Data Collection" ;
+    dcite:IsDocumentedBy <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcite:IsPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0002-4698-9542> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Loh, Alan" .
+
+<https://doi.org/10.25935/xs9j-nd90> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2021gl096990>,
+        <https://doi.org/10.1029/2022gl099237>,
+        <https://doi.org/10.1029/2023gl105318>,
+        <https://doi.org/10.1029/2023ja031287>,
+        <https://doi.org/10.25935/j7br-f293>,
+        <https://doi.org/10.25935/zmmz-ca38>,
+        <https://doi.org/10.3847/1538-4357/ac0af1> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1sxh-aq56> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos N2 Dataset" ;
+    dcite:Documents <https://doi.org/10.25935/j7br-f293> ;
+    dcite:IsPartOf <https://doi.org/10.25935/1sxh-aq56> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0002-9552-8822> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Louis, Corentin",
+        "Louis, Corentin K" .
+
+<https://doi.org/10.25935/1sxh-aq56> a dcmitype:Collection,
+        schema:Collection ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Schippers, Patricia" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1029/2023ja031363>,
+        <https://doi.org/10.17189/1519614>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/j7br-f293> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos Data Collection" ;
+    dcite:HasPart <https://doi.org/10.25935/2f8g-c505>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/6d16-bm97>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/b9nf-9558>,
+        <https://doi.org/10.25935/f8ns-0911>,
+        <https://doi.org/10.25935/h98j-ma66>,
+        <https://doi.org/10.25935/xs9j-nd90>,
+        <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1519614> ;
+    dcite:IsDocumentedBy <https://doi.org/10.25935/j7br-f293> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/dzrb-p221> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-9177-8405>,
+        <https://orcid.org/0000-0003-0277-3253>,
+        <https://orcid.org/0000-0003-0635-7361>,
+        <https://orcid.org/0000-0003-3461-5604> ;
+    dcterms:isReferencedBy <http://hdl.handle.net/1983/fd9af6c9-8bba-44c8-82ac-6cfbbbfb4b13>,
+        <http://hdl.handle.net/2027.42/95429>,
+        <http://hdl.handle.net/2381/18723>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1004.2447>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1501.01139>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/2110.12713>,
+        <https://doi.org/10.1007/978-1-4020-2774-1_4>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2009ja014262>,
+        <https://doi.org/10.25935/zkxb-6c84>,
+        <https://doi.org/10.3389/fspas.2022.800279>,
+        <https://doi.org/10.48550/arxiv.1004.2447>,
+        <https://doi.org/10.48550/arxiv.1501.01139>,
+        <https://doi.org/10.48550/arxiv.2110.12713> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/zkxb-6c84> ;
+    dcterms:title "Effect of an interplanetary coronal mass ejection on Saturn’s radio emission. Supplementary material" ;
+    dcite:Cites <http://aspbooks.org/publications/347/029.pdf>,
+        <https://doi.org/10.1007/s11214-004-1432-2>,
+        <https://doi.org/10.1007/s12145-010-0049-0>,
+        <https://doi.org/10.1016/j.ascom.2014.07.007>,
+        <https://doi.org/10.1016/j.ascom.2014.12.007>,
+        <https://doi.org/10.1016/j.pss.2017.07.007>,
+        <https://doi.org/10.1029/2004ja010959>,
+        <https://doi.org/10.1029/2009ja014262> ;
+    dcite:IsDerivedFrom <https://doi.org/10.17189/1519608>,
+        <https://doi.org/10.25935/zkxb-6c84> ;
+    dcite:IsSupplementTo <https://doi.org/10.3389/fspas.2022.800279> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/tv9m-hx48> a dcmitype:InteractiveResource,
+        schema:CreativeWork ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-4475-0930> ;
+    dcterms:isReferencedBy <https://arxiv.org/abs/http://arxiv.org/abs/1709.03821>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1709.04386>,
+        <https://arxiv.org/abs/http://arxiv.org/abs/1808.08055>,
+        <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1553/pre8s45>,
+        <https://doi.org/10.1553/pre8s455>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.48550/arxiv.1709.03821>,
+        <https://doi.org/10.48550/arxiv.1709.04386>,
+        <https://doi.org/10.48550/arxiv.1808.08055>,
+        <https://doi.org/10.60692/1kvzq-9dm16>,
+        <https://doi.org/10.60692/7j6wv-f5x32>,
+        <https://doi.org/10.60692/g2ea7-y7n62>,
+        <https://doi.org/10.60692/x88gk-zf310> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/kpge-zb59> ;
+    dcterms:title "Jupiter Probability Tool" ;
+    dcite:IsDerivedFrom <https://doi.org/10.25935/1zbg-ek27>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/kpge-zb59> ;
+    dcite:References <https://doi.org/10.1002/2016ja023779>,
+        <https://doi.org/10.1051/0004-6361/201630025>,
+        <https://doi.org/10.1051/0004-6361/201833586>,
+        <https://doi.org/10.1051/0004-6361/201935161>,
+        <https://doi.org/10.1051/0004-6361/202244246>,
+        <https://doi.org/10.1553/pre8s45>,
+        <https://doi.org/10.1553/pre8s455> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.25935/j7br-f293> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Vogl, Dieter" ],
+        [ a foaf:Person ;
+            foaf:name "Boisnard, Gaëlle" ],
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0002-8428-1369>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:isReferencedBy <https://doi.org/10.1007/978-1-4020-2774-1_6>,
+        <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972>,
+        <https://doi.org/10.25935/1sxh-aq56>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/9zab-fp47>,
+        <https://doi.org/10.25935/f8ns-0911> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:references <https://doi.org/10.25935/3pve-gc54>,
+        <https://doi.org/10.25935/5jfx-dh49>,
+        <https://doi.org/10.25935/xs9j-nd90> ;
+    dcterms:title "Cassini/RPWS/HFR LESIA/Kronos Data Collection Description (Version 1.8)" ;
+    dcite:Documents <https://doi.org/10.25935/1sxh-aq56> ;
+    dcite:References <https://doi.org/10.1007/s11214-004-1434-0>,
+        <https://doi.org/10.1029/2003ja010260>,
+        <https://doi.org/10.1029/2003ja010261>,
+        <https://doi.org/10.1029/2004rs003070>,
+        <https://doi.org/10.1029/95rs02479>,
+        <https://doi.org/10.1029/96rs01972> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://doi.org/10.1553/pre8s455> dcterms:references <https://doi.org/10.25935/4khb-mn37>,
+        <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/8adk-k034>,
+        <https://doi.org/10.25935/aee1-vq70>,
+        <https://doi.org/10.25935/dv2f-x016>,
+        <https://doi.org/10.25935/mpf0-v756>,
+        <https://doi.org/10.25935/pbpe-bf82>,
+        <https://doi.org/10.25935/qrmq-x194>,
+        <https://doi.org/10.25935/temb-ys31>,
+        <https://doi.org/10.25935/tv9m-hx48>,
+        <https://doi.org/10.25935/x1yw-1w68>,
+        <https://doi.org/10.25935/zzv2-pe64> ;
+    biblink:scheme "doi" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://orcid.org/0000-0002-8428-1369> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Lamy, L.",
+        "Lamy, Laurent" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+

@@ -1,0 +1,56 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/spar/cito/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://ror.org/01vqrde47> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Observatoire Radioastronomique de Nançay" .
+
+<https://doi.org/10.25935/82p1-3d33> a dcmitype:InteractiveResource,
+        schema:CreativeWork ;
+    dcterms:creator <https://ror.org/01vqrde47> ;
+    dcterms:isPartOf <https://doi.org/10.25935/7nsb-wv53> ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Nancay Decameter Array (NDA) NewRoutine Receiver" ;
+    ns1:isDescribedBy <https://doi.org/10.1553/pre8s455> ;
+    ns1:usesDataFrom <https://doi.org/10.25935/7t8g-d241>,
+        <https://doi.org/10.25935/7zcg-8e29>,
+        <https://doi.org/10.25935/x1yw-1w68> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/7zcg-8e29> ;
+    rdf:predicate ns1:usesDataFrom ;
+    rdf:subject <https://doi.org/10.25935/82p1-3d33> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/7t8g-d241> ;
+    rdf:predicate ns1:usesDataFrom ;
+    rdf:subject <https://doi.org/10.25935/82p1-3d33> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/7nsb-wv53> ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/82p1-3d33> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1553/pre8s455> ;
+    rdf:predicate ns1:isDescribedBy ;
+    rdf:subject <https://doi.org/10.25935/82p1-3d33> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/x1yw-1w68> ;
+    rdf:predicate ns1:usesDataFrom ;
+    rdf:subject <https://doi.org/10.25935/82p1-3d33> ;
+    prov:wasInformedBy "Observatoire de Paris" .
+

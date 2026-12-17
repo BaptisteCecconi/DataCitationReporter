@@ -1,0 +1,61 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/57j1-he11> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator [ a foaf:Person ;
+            foaf:name "Fayard, Aurélie" ],
+        <https://orcid.org/0000-0001-5443-4128>,
+        <https://orcid.org/0000-0001-5893-1797>,
+        <https://orcid.org/0000-0001-7269-5997>,
+        <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0001-8692-0331>,
+        <https://orcid.org/0000-0001-9629-2922>,
+        <https://orcid.org/0000-0002-0156-8162>,
+        <https://orcid.org/0000-0002-4118-3574>,
+        <https://orcid.org/0000-0002-9099-8366> ;
+    dcterms:publisher "Observatoire de Paris" ;
+    dcterms:title "Je souhaite créer mon identifiant ORCID" ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-5443-4128> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Servillat, Mathieu" .
+
+<https://orcid.org/0000-0001-5893-1797> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Boisson, Catherine" .
+
+<https://orcid.org/0000-0001-7269-5997> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Tisserand, Louis" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0001-8692-0331> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Veillard, Hélène" .
+
+<https://orcid.org/0000-0001-9629-2922> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Le Sidaner, Pierre" .
+
+<https://orcid.org/0000-0002-0156-8162> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Aboudarham, Jean" .
+
+<https://orcid.org/0000-0002-4118-3574> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Stoll, Véronique" .
+
+<https://orcid.org/0000-0002-9099-8366> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Erard, Stéphane" .
+

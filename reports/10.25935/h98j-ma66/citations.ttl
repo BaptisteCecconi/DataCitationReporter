@@ -1,0 +1,68 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcite: <http://purl.org/spar/datacite/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+@prefix vorel: <http://www.ivoa.net/rdf/voresource/relationship_type#> .
+
+<https://doi.org/10.1016/j.pss.2021.105344> biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/h98j-ma66> .
+
+<https://doi.org/10.48550/arxiv.2102.07588> biblink:scheme "doi" ;
+    vorel:Cites <https://doi.org/10.25935/h98j-ma66> .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+<https://orcid.org/0000-0003-1672-9878> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Zarka, Philippe" .
+
+<https://doi.org/10.25935/1sxh-aq56> dcite:haspart <https://doi.org/10.25935/h98j-ma66> ;
+    dcite:isPartOf <https://doi.org/10.25935/h98j-ma66> ;
+    biblink:scheme "doi" .
+
+<https://doi.org/10.25935/h98j-ma66> a dcmitype:Dataset,
+        schema:Dataset ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571>,
+        <https://orcid.org/0000-0003-1672-9878> ;
+    dcterms:publisher "ObsParis" ;
+    dcterms:title "Cassini RPWS Jupiter Encounter Calibrated Dataset" ;
+    dcite:IsDescribedBy <https://doi.org/10.1029/2003ja010260> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/h98j-ma66> ;
+    rdf:predicate dcite:haspart ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "OpenAIRE Graph (via Datacite)" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/h98j-ma66> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.1016/j.pss.2021.105344> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/h98j-ma66> ;
+    rdf:predicate vorel:Cites ;
+    rdf:subject <https://doi.org/10.48550/arxiv.2102.07588> ;
+    prov:wasInformedBy "biblinks" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.1029/2003ja010260> ;
+    rdf:predicate dcite:IsDescribedBy ;
+    rdf:subject <https://doi.org/10.25935/h98j-ma66> ;
+    prov:wasInformedBy "ObsParis" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/h98j-ma66> ;
+    rdf:predicate dcite:isPartOf ;
+    rdf:subject <https://doi.org/10.25935/1sxh-aq56> ;
+    prov:wasInformedBy "DataCite Commons" .
+

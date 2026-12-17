@@ -1,0 +1,28 @@
+@prefix biblink: <http://www.ivoa.net/rdf/biblink#> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://purl.org/vocab/frbr/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+
+<https://doi.org/10.25935/7jj8-v683> a dcmitype:Text,
+        schema:ScholarlyArticle ;
+    dcterms:creator <https://orcid.org/0000-0001-7915-5571> ;
+    dcterms:publisher "PADC" ;
+    dcterms:title "Individual Repository for VESPA Service Resource Descriptor in DaCHS" ;
+    ns1:revisionOf <https://doi.org/10.25935/pqtn-6w68> ;
+    biblink:scheme "doi" ;
+    prov:wasInformedBy "DataCite" .
+
+<https://orcid.org/0000-0001-7915-5571> a foaf:Person ;
+    biblink:scheme "orcid" ;
+    foaf:name "Cecconi, Baptiste" .
+
+[] a rdf:Statement ;
+    rdf:object <https://doi.org/10.25935/pqtn-6w68> ;
+    rdf:predicate ns1:revisionOf ;
+    rdf:subject <https://doi.org/10.25935/7jj8-v683> ;
+    prov:wasInformedBy "PADC" .
+
