@@ -7,14 +7,40 @@ from thefuzz import fuzz
 from rdflib import URIRef, Literal, BNode
 from rdflib.namespace import PROV, DCTERMS, RDF, FOAF
 
-from .static import (
+from ..static import (
     CROSSREF_DATACITATIONS_URL,
     CROSSREF_WORKS_URL,
 )
-from .mappings import datacite_relation, CROSSREF_TYPES
-from .rdf import URIRefDoi, shorten_doi, Graph
-from .namespaces import BIBLINK
-from .connect import get
+from ..mappings import datacite_relation, CROSSREF_TYPES
+from ..rdf import URIRefDoi, shorten_doi, Graph
+from ..namespaces import BIBLINK
+from ..connect import get
+
+
+class Metadata:
+    """Metadata class"""
+
+    def __init__(self, content):
+        self.data = content
+
+    @property
+    def data(self):
+        """data property getter"""
+        return self._data
+
+    @data.setter
+    def data(self, content):
+        self._data = content
+
+    @property
+    def json(self):
+        """get data as json"""
+        return self._data
+
+    @property
+    def graph(self):
+        """get data as graph"""
+        return Graph()
 
 
 def get_single_doi(doi: str, use_cache: bool = True) -> Dict:
@@ -27,7 +53,7 @@ def get_single_doi(doi: str, use_cache: bool = True) -> Dict:
     data = get(access_url, use_cache=use_cache)
     if data is None:
         return {}
-    return data["message"]
+    return Metadata(data["message"]).json
 
 
 # def get_eventdata(pid, api_url=CROSSREF_EVENTDATA_URL):
@@ -79,7 +105,7 @@ def get_datacitations(pid: URIRef, api_url=CROSSREF_DATACITATIONS_URL, use_cache
     """Get citation data from CrossRef DataCitations API.
 
     :param pid: Persistent identifier
-    :param api_url: Openaire Scholexplorer API URL (defaults to CROSSREF_DATACITATIONS_URL)
+    :param api_url: CrossRef DataCitations API URL (defaults to CROSSREF_DATACITATIONS_URL)
     :param use_cache: whether to use cached data
     :return: citation data as a Graph object
     """

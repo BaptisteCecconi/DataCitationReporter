@@ -35,6 +35,7 @@ CROSSREF_WORKS_URL = "https://api.crossref.org/works"
 DOI_RA_URL = "https://doi.org/ra"
 
 DATACITE_DOIS_URL = "https://api.datacite.org/dois"
+DATACITE_EVENTS_URL = "https://api.datacite.org/events"
 
 REVERSE_PROPERTY = {
     DCITE.IsPartOf: DCITE.HasPart,

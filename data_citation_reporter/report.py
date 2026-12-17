@@ -9,10 +9,13 @@ from rdflib import Literal, Node, BNode
 from rdflib.namespace import RDF, DCTERMS, PROV, FOAF
 
 from .biblinks import get_biblinks
+
+# from .crossref import get_dois_from_prefix as get_datacite_dois_from_prefix
 from .crossref import get_datacitations, check_crossref
 from .crossref import import_doi as crossref_import_doi
-from .datacite import get_dois_from_prefix, check_datacite, parse_doi_metadata_to_graph
-from .datacite import import_doi as datacite_import_doi
+from .datacite.doi import get_dois_from_prefix as get_datacite_dois_from_prefix
+from .datacite.doi import check_datacite, parse_doi_metadata_to_graph
+from .datacite.doi import import_doi as datacite_import_doi
 from .doi import get_registration_agency
 from .namespaces import BIBLINK, VOREL, DCITE
 from .mappings import predicate_repr, datacite_relation
@@ -21,6 +24,20 @@ from .openaire import get_scholexplorer, get_openaire_graph
 from .opencitations import get_opencitations
 from .rdf import URIRefDoi, Graph, shorten_doi
 from .static import DOI_PREFIX_PADC
+
+
+def dois_from_prefix(prefix: str) -> list:
+    """Get list of DOIs froma  prefix
+
+    :param prefix: DOI prefix (10.xxxx)
+    :return: list of DOIs
+    """
+    doi_agency = get_registration_agency(prefix)
+    get_dois_from_agency = {
+        "DataCite": get_datacite_dois_from_prefix,
+        #        "CrossRef": get_crossref_dois_from_prefix,
+    }
+    return get_dois_from_agency[doi_agency](prefix)
 
 
 class Report(Graph):
@@ -94,7 +111,7 @@ class Report(Graph):
     @classmethod
     def for_prefix(cls, doi_prefix=DOI_PREFIX_PADC):
         """Class method to return a Report object for a given DOI prefix"""
-        g = cls(metadata=get_dois_from_prefix(doi_prefix=doi_prefix))
+        g = cls(metadata=dois_from_prefix(prefix=doi_prefix))
         return g
 
     def _import_known_relations(self):

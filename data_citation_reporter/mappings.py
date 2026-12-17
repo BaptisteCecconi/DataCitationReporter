@@ -2,7 +2,7 @@
 """Utility module for storing mappings."""
 
 from rdflib import URIRef
-from rdflib.namespace import DCMITYPE, SDO, DCTERMS
+from rdflib.namespace import DCMITYPE, SDO, DCTERMS, FOAF
 
 from .namespaces import CITO, FRBR, VOREL
 
@@ -64,6 +64,9 @@ DATACITE_RELATIONS = {
     "HasTranslation": FRBR.translation,
     "IsIdenticalTo": DCTERMS.identifier,
     "Other": DCTERMS.relation,
+    "IsFundedBy": FOAF.fundedBy,
+    "IsAuthoredBy": DCTERMS.creator,
+    "IsAuthoredAt": SDO.locationCreated,
 }
 
 PREDICATE_REPRESENTATIONS = {
@@ -110,6 +113,9 @@ PREDICATE_REPRESENTATIONS = {
     # extra predicates
     DCTERMS.references: "references",
     VOREL.Cites: "cites",
+    FOAF.fundedBy: "is funded by",
+    DCTERMS.creator: "is authored by",
+    SDO.locationCreated: "is authored at",
 }
 
 

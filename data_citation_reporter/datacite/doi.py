@@ -6,12 +6,12 @@ from typing import List, Dict
 from rdflib import URIRef, Literal, BNode
 from rdflib.namespace import PROV, DCTERMS, RDF, SDO, FOAF
 
-from .rdf import shorten_doi
-from .static import DATACITE_DOIS_URL
-from .connect import get
-from .rdf import Graph, URIRefDoi, URIRefBibcode, URIRefArXiv
-from .namespaces import BIBLINK
-from .mappings import RESOURCE_TYPE_SDO_DCMITYPE, datacite_relation
+from ..static import DATACITE_DOIS_URL
+from ..connect import get
+from ..rdf import shorten_doi
+from ..rdf import Graph, URIRefDoi, URIRefBibcode, URIRefArXiv
+from ..namespaces import BIBLINK
+from ..mappings import RESOURCE_TYPE_SDO_DCMITYPE, datacite_relation
 
 
 def get_single_doi(doi, api_url=DATACITE_DOIS_URL, use_cache: bool = True) -> Dict:
